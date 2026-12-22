@@ -1,0 +1,58 @@
+---
+title: "check peak"
+output: html_notebook
+---
+
+
+```{r}
+library(readr)
+library(dplyr)
+library(purrr)
+library(ggplot2)
+
+files <- list.files( pattern = "\\.csv$", full.names = TRUE)
+
+all_data <- map_dfr(files, \(f)
+  read_csv(f, col_names = "value", show_col_types = FALSE) |>
+    mutate(kb = row_number(),
+           file = substr(basename(f), 1, 5))) |>
+  mutate(kb = kb*2)
+
+
+ggplot(all_data, aes(x=kb, y=value, color=file)) + geom_path() + facet_grid(file~.) + xlim(800,1200)
+```
+Detect peaks using FWHM
+
+```{r}
+
+
+fwhm <- function(x, y, win = 20) {
+  ys <- as.numeric(stats::filter(y, rep(1 / win, win), sides = 2))
+  ys[is.na(ys)] <- y[is.na(ys)]
+  base <- median(ys)
+  mid  <- which(x > quantile(x, 0.3) & x < quantile(x, 0.7))
+  p    <- mid[which.max(ys[mid])]
+  half <- base + (ys[p] - base) / 2
+  l <- max(which(ys[1:p] < half))
+  r <- p - 1 + min(which(ys[p:length(ys)] < half))
+  tibble(peak_kb = x[p], height = ys[p] - base, fwhm = x[r] - x[l],
+         snr = (ys[p] - base) / sd(ys))
+}
+
+peaks_threequarter <- all_data |> filter(kb<1200 & kb>800) |> arrange(file, kb) |> group_by(file) |> reframe(fwhm(kb, value, win=20))
+peaks_threequarter
+
+peaks_mid <- all_data  |> arrange(file, kb) |> group_by(file) |> reframe(fwhm(kb, value, win=30))
+
+peaks_both <- peaks_mid |> bind_rows(peaks_threequarter)
+
+write_csv(peaks_both, file="peaks.csv")
+
+all_data <- all_data |> mutate(dist_ori = kb - 945*2)
+
+ggplot() + geom_path(data=all_data |> filter(file=="FO053"), aes(x=dist_ori, y=value)) + geom_rect(data=peaks_both |> filter(file=="FO053"), aes(xmin=peak_kb-fwhm-945*2, xmax=peak_kb+fwhm-945*2, ymin=-0.01, ymax=0), fill="orange") + theme_classic() + ylab("Normalized Hi-C counts") -> exampleT50
+
+ggsave(exampleT50, filename="example_T50.pdf", width=8, height=4)
+
+```
+
