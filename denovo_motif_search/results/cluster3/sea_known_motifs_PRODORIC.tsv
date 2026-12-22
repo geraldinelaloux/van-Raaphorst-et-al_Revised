@@ -1,0 +1,10 @@
+RANK	DB	ID	ALT_ID	CONSENSUS	TP	TP%	FP	FP%	ENR_RATIO	SCORE_THR	PVALUE	LOG_PVALUE	EVALUE	LOG_EVALUE	QVALUE	LOG_QVALUE
+1	/mnt/c/Users/P255755/OneDrive - University of Groningen/working_files_manus_natmicro/T-Rex output/motif_databases/PROKARYOTE/prodoric_2021.9.meme	MX000302	OxyR	TCTTCATSDMA	54	9.85	113	5.85	1.7	11	2.39e-3	-6.04	7.94e-1	-0.23	7.94e-1	-0.23
+2	/mnt/c/Users/P255755/OneDrive - University of Groningen/working_files_manus_natmicro/T-Rex output/motif_databases/PROKARYOTE/prodoric_2021.9.meme	MX000018	CtsR	RGTCAAAVWWRGTCAAH	10	1.82	11	0.57	3.23	12	1.00e-2	-4.60	3.34e0	1.21	1.00e0	0.00
+3	/mnt/c/Users/P255755/OneDrive - University of Groningen/working_files_manus_natmicro/T-Rex output/motif_databases/PROKARYOTE/prodoric_2021.9.meme	MX000157	PdhR	DAYYGGYHWGACMADYT	10	1.82	11	0.57	3.23	9.7	1.00e-2	-4.60	3.34e0	1.21	1.00e0	0.00
+4	/mnt/c/Users/P255755/OneDrive - University of Groningen/working_files_manus_natmicro/T-Rex output/motif_databases/PROKARYOTE/prodoric_2021.9.meme	MX000395	CitB	GTKWTTTAWTTRWTKWAWKR	33	6.02	73	3.78	1.62	2.5	2.63e-2	-3.64	8.77e0	2.17	1.00e0	0.00
+5	/mnt/c/Users/P255755/OneDrive - University of Groningen/working_files_manus_natmicro/T-Rex output/motif_databases/PROKARYOTE/prodoric_2021.9.meme	MX000349	GluR	ATTTRATTMCWWYGKMAWTTAAY	10	1.82	14	0.72	2.58	4.9	2.88e-2	-3.55	9.58e0	2.26	1.00e0	0.00
+
+# SEA (Simple Enrichment Analysis): Version 5.5.9 compiled on May 27 2026 at 12:41:20
+# The format of this file is described at https://meme-suite.org/meme/doc/sea-output-format.html.
+# sea --p target.fasta --n background.fasta --m /mnt/c/Users/P255755/OneDrive - University of Groningen/working_files_manus_natmicro/T-Rex output/motif_databases/PROKARYOTE/prodoric_2021.9.meme --text

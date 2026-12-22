@@ -1,0 +1,2001 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.9 (Release date: Fri Nov 21 15:33:51 2025 -0800)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= target.fasta
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+BD_RS00130               1.0000    351  BD_RS00165               1.0000    351  
+BD_RS00240               1.0000    351  BD_RS00295               1.0000    351  
+BD_RS00350               1.0000    351  BD_RS00390               1.0000    351  
+BD_RS00405               1.0000    351  BD_RS00490               1.0000    351  
+BD_RS00515               1.0000    351  BD_RS00525               1.0000    351  
+BD_RS00570               1.0000    351  BD_RS00675               1.0000    351  
+BD_RS00690               1.0000    351  BD_RS00730               1.0000    351  
+BD_RS00750               1.0000    351  BD_RS00780               1.0000    351  
+BD_RS01000               1.0000    351  BD_RS01035               1.0000    351  
+BD_RS01040               1.0000    351  BD_RS01060               1.0000    351  
+BD_RS01145               1.0000    351  BD_RS01275               1.0000    351  
+BD_RS01370               1.0000    351  BD_RS01415               1.0000    351  
+BD_RS01425               1.0000    351  BD_RS01525               1.0000    351  
+BD_RS01565               1.0000    351  BD_RS01720               1.0000    181  
+BD_RS01730               1.0000    351  BD_RS01745               1.0000    351  
+BD_RS01880               1.0000    351  BD_RS01885               1.0000    351  
+BD_RS02130               1.0000    351  BD_RS02160               1.0000    181  
+BD_RS02230               1.0000    351  BD_RS02235               1.0000    351  
+BD_RS02285               1.0000    351  BD_RS02355               1.0000    351  
+BD_RS02370               1.0000    351  BD_RS02420               1.0000    351  
+BD_RS02425               1.0000    351  BD_RS02460               1.0000    351  
+BD_RS02465               1.0000    351  BD_RS02580               1.0000    351  
+BD_RS02630               1.0000    181  BD_RS02650               1.0000    351  
+BD_RS02680               1.0000    351  BD_RS02765               1.0000    181  
+BD_RS02775               1.0000    351  BD_RS02785               1.0000    351  
+BD_RS02800               1.0000    351  BD_RS02815               1.0000    351  
+BD_RS02855               1.0000    351  BD_RS02880               1.0000    351  
+BD_RS02925               1.0000    351  BD_RS02995               1.0000    351  
+BD_RS03065               1.0000    351  BD_RS03090               1.0000    351  
+BD_RS03110               1.0000    351  BD_RS03385               1.0000    351  
+BD_RS18145               1.0000    351  BD_RS03395               1.0000    351  
+BD_RS03470               1.0000    351  BD_RS03575               1.0000    351  
+BD_RS03585               1.0000    351  BD_RS03605               1.0000    351  
+BD_RS03610               1.0000    181  BD_RS03650               1.0000    351  
+BD_RS03665               1.0000    351  BD_RS03785               1.0000    351  
+BD_RS03825               1.0000    351  BD_RS03880               1.0000    351  
+BD_RS03995               1.0000    181  BD_RS04045               1.0000    181  
+BD_RS04050               1.0000    351  BD_RS04055               1.0000    351  
+BD_RS04105               1.0000    351  BD_RS04175               1.0000    351  
+BD_RS04180               1.0000    351  BD_RS04235               1.0000    351  
+BD_RS04295               1.0000    181  BD_RS04500               1.0000    351  
+BD_RS04565               1.0000    351  BD_RS04630               1.0000    351  
+BD_RS04635               1.0000    351  BD_RS04645               1.0000    351  
+BD_RS04845               1.0000    351  BD_RS04945               1.0000    351  
+BD_RS04955               1.0000    351  BD_RS04965               1.0000    351  
+BD_RS04970               1.0000    351  BD_RS04975               1.0000    351  
+BD_RS05005               1.0000    351  BD_RS05130               1.0000    351  
+BD_RS05240               1.0000    351  BD_RS05325               1.0000    181  
+BD_RS05450               1.0000    351  BD_RS05640               1.0000    351  
+BD_RS05645               1.0000    351  BD_RS05650               1.0000    181  
+BD_RS05705               1.0000    351  BD_RS05755               1.0000    351  
+BD_RS05830               1.0000    351  BD_RS05850               1.0000    351  
+BD_RS18395               1.0000    351  BD_RS05865               1.0000    351  
+BD_RS05900               1.0000    351  BD_RS06055               1.0000    351  
+BD_RS06080               1.0000    181  BD_RS06245               1.0000    351  
+BD_RS06250               1.0000    351  BD_RS06260               1.0000    351  
+BD_RS06265               1.0000    181  BD_RS06515               1.0000    351  
+BD_RS06520               1.0000    351  BD_RS06535               1.0000    351  
+BD_RS06595               1.0000    351  BD_RS06675               1.0000    351  
+BD_RS06710               1.0000    351  BD_RS18165               1.0000    351  
+BD_RS06810               1.0000    351  BD_RS06840               1.0000    351  
+BD_RS06855               1.0000    351  BD_RS06975               1.0000    351  
+BD_RS07085               1.0000    351  BD_RS07090               1.0000    351  
+BD_RS07210               1.0000    351  BD_RS07220               1.0000    351  
+BD_RS07245               1.0000    351  BD_RS07260               1.0000    351  
+BD_RS07265               1.0000    351  BD_RS07270               1.0000    351  
+BD_RS07275               1.0000    351  BD_RS07490               1.0000    351  
+BD_RS07835               1.0000    351  BD_RS07840               1.0000    351  
+BD_RS08060               1.0000    351  BD_RS08075               1.0000    351  
+BD_RS08320               1.0000    351  BD_RS08325               1.0000    351  
+BD_RS08330               1.0000    351  BD_RS08345               1.0000    351  
+BD_RS08420               1.0000    351  BD_RS08440               1.0000    351  
+BD_RS08615               1.0000    351  BD_RS08740               1.0000    351  
+BD_RS08755               1.0000    351  BD_RS08855               1.0000    351  
+BD_RS09295               1.0000    351  BD_RS09315               1.0000    351  
+BD_RS18175               1.0000    351  BD_RS09350               1.0000    351  
+BD_RS09355               1.0000    351  BD_RS09370               1.0000    351  
+BD_RS09385               1.0000    351  BD_RS09390               1.0000    181  
+BD_RS09395               1.0000    351  BD_RS09410               1.0000    351  
+BD_RS09580               1.0000    351  BD_RS09590               1.0000    351  
+BD_RS09600               1.0000    181  BD_RS09635               1.0000    351  
+BD_RS09640               1.0000    351  BD_RS09815               1.0000    351  
+BD_RS09995               1.0000    351  BD_RS10130               1.0000    351  
+BD_RS10265               1.0000    351  BD_RS10270               1.0000    351  
+BD_RS10280               1.0000    351  BD_RS10465               1.0000    351  
+BD_RS10535               1.0000    351  BD_RS10560               1.0000    351  
+BD_RS10620               1.0000    351  BD_RS10625               1.0000    351  
+BD_RS10715               1.0000    181  BD_RS10775               1.0000    351  
+BD_RS18180               1.0000    351  BD_RS11005               1.0000    351  
+BD_RS11180               1.0000    351  BD_RS11265               1.0000    181  
+BD_RS11430               1.0000    351  BD_RS11445               1.0000    351  
+BD_RS11535               1.0000    351  BD_RS11565               1.0000    351  
+BD_RS11950               1.0000    351  BD_RS11955               1.0000    351  
+BD_RS11960               1.0000    181  BD_RS11975               1.0000    351  
+BD_RS12000               1.0000    351  BD_RS12055               1.0000    351  
+BD_RS12070               1.0000    181  BD_RS12110               1.0000    351  
+BD_RS12210               1.0000    351  BD_RS12215               1.0000    351  
+BD_RS12220               1.0000    351  BD_RS12240               1.0000    351  
+BD_RS12250               1.0000    351  BD_RS12285               1.0000    351  
+BD_RS12330               1.0000    181  BD_RS12335               1.0000    351  
+BD_RS12340               1.0000    351  BD_RS12400               1.0000    351  
+BD_RS12405               1.0000    351  BD_RS12450               1.0000    351  
+BD_RS12510               1.0000    181  BD_RS12525               1.0000    181  
+BD_RS12710               1.0000    181  BD_RS12750               1.0000    351  
+BD_RS12795               1.0000    351  BD_RS12845               1.0000    351  
+BD_RS12880               1.0000    351  BD_RS12885               1.0000    351  
+BD_RS12890               1.0000    351  BD_RS13005               1.0000    351  
+BD_RS13130               1.0000    351  BD_RS13180               1.0000    351  
+BD_RS13225               1.0000    351  BD_RS13280               1.0000    351  
+BD_RS13290               1.0000    351  BD_RS13335               1.0000    351  
+BD_RS13350               1.0000    351  BD_RS13425               1.0000    351  
+BD_RS13805               1.0000    351  BD_RS13810               1.0000    351  
+BD_RS13815               1.0000    351  BD_RS13835               1.0000    351  
+BD_RS13845               1.0000    351  BD_RS13850               1.0000    351  
+BD_RS13855               1.0000    351  BD_RS13860               1.0000    351  
+BD_RS13870               1.0000    351  BD_RS13885               1.0000    351  
+BD_RS13980               1.0000    351  BD_RS13985               1.0000    181  
+BD_RS14040               1.0000    351  BD_RS14050               1.0000    351  
+BD_RS14070               1.0000    351  BD_RS14075               1.0000    351  
+BD_RS14165               1.0000    351  BD_RS14180               1.0000    351  
+BD_RS14195               1.0000    351  BD_RS14220               1.0000    351  
+BD_RS14395               1.0000    181  BD_RS14405               1.0000    351  
+BD_RS14410               1.0000    351  BD_RS14420               1.0000    181  
+BD_RS14435               1.0000    351  BD_RS14500               1.0000    351  
+BD_RS14510               1.0000    351  BD_RS14555               1.0000    351  
+BD_RS14565               1.0000    351  BD_RS14620               1.0000    351  
+BD_RS14625               1.0000    351  BD_RS14660               1.0000    351  
+BD_RS14720               1.0000    351  BD_RS14735               1.0000    351  
+BD_RS14775               1.0000    351  BD_RS14800               1.0000    351  
+BD_RS14810               1.0000    351  BD_RS14815               1.0000    351  
+BD_RS14840               1.0000    181  BD_RS14845               1.0000    351  
+BD_RS14855               1.0000    351  BD_RS14860               1.0000    351  
+BD_RS14865               1.0000    351  BD_RS14890               1.0000    351  
+BD_RS14900               1.0000    351  BD_RS14915               1.0000    351  
+BD_RS14925               1.0000    351  BD_RS15065               1.0000    181  
+BD_RS15125               1.0000    351  BD_RS15130               1.0000    351  
+BD_RS15145               1.0000    351  BD_RS15175               1.0000    351  
+BD_RS15240               1.0000    351  BD_RS15345               1.0000    351  
+BD_RS15435               1.0000    351  BD_RS15500               1.0000    351  
+BD_RS15525               1.0000    351  BD_RS15575               1.0000    181  
+BD_RS15595               1.0000    351  BD_RS15600               1.0000    351  
+BD_RS15620               1.0000    351  BD_RS15705               1.0000    351  
+BD_RS15865               1.0000    351  BD_RS15885               1.0000    351  
+BD_RS16030               1.0000    351  BD_RS16055               1.0000    351  
+BD_RS16070               1.0000    351  BD_RS16150               1.0000    351  
+BD_RS16155               1.0000    351  BD_RS16160               1.0000    351  
+BD_RS16165               1.0000    351  BD_RS16350               1.0000    351  
+BD_RS16445               1.0000    351  BD_RS16450               1.0000    351  
+BD_RS16485               1.0000    351  BD_RS16495               1.0000    351  
+BD_RS16560               1.0000    351  BD_RS16860               1.0000    351  
+BD_RS16875               1.0000    351  BD_RS16885               1.0000    351  
+BD_RS17000               1.0000    351  BD_RS17005               1.0000    351  
+BD_RS17170               1.0000    181  BD_RS17185               1.0000    351  
+BD_RS17245               1.0000    351  BD_RS17270               1.0000    351  
+BD_RS17280               1.0000    351  BD_RS17315               1.0000    351  
+BD_RS17375               1.0000    351  BD_RS17565               1.0000    181  
+BD_RS17570               1.0000    351  BD_RS17630               1.0000    351  
+BD_RS17655               1.0000    351  BD_RS17700               1.0000    351  
+BD_RS17735               1.0000    351  BD_RS17740               1.0000    181  
+BD_RS17765               1.0000    351  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme target.fasta -dna -oc meme_out -mod zoops -nmotifs 4 -minw 6 -maxw 24 -revcomp -markov_order 2 
+
+model:  mod=         zoops    nmotifs=         4    evt=           inf
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: + -
+width:  minw=            6    maxw=           24
+nsites: minsites=        2    maxsites=      319    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=          106699    N=             319
+sample: seed=            0    hsfrac=          0
+        searchsize= 100000    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.266 C 0.234 G 0.234 T 0.266 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.266 C 0.234 G 0.234 T 0.266 
+Background model order: 2
+********************************************************************************
+
+
+********************************************************************************
+MOTIF GTCTCARAATGAGAC MEME-1	width =  15  sites =  54  llr = 657  E-value = 1.0e-030
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif GTCTCARAATGAGAC MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  1:2119686:3a:a:
+pos.-specific     C  ::628:2112::::8
+probability       G  9:1::13:1:7:a::
+matrix            T  :9171::128::::2
+
+         bits    2.1                
+                 1.9             *  
+                 1.7            *** 
+                 1.5 **         *** 
+Relative         1.3 **   *   ******
+Entropy          1.0 **  ** * ******
+(17.6 bits)      0.8 **  ** * ******
+                 0.6 ** ***** ******
+                 0.4 ***************
+                 0.2 ***************
+                 0.0 ---------------
+
+Multilevel           GTCTCAAAATGAGAC
+consensus              AC  G  CA   T
+sequence                            
+                                    
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GTCTCARAATGAGAC MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value                 Site    
+-------------            ------  ----- ---------            ---------------
+BD_RS02855                   -    236  6.19e-09 GCGAAGGTCC GTCTCACAATGAGAC CAAGGTCCTA
+BD_RS05830                   -    199  9.77e-09 TGGCCCGACC GTCTCAAAATGAGAT CAAACCCTTT
+BD_RS05705                   -    104  9.77e-09 CAAGATCTTC GTCTCAAAATGAGAT CCCCGTGAAA
+BD_RS02580                   -     49  9.77e-09 TTTTTGGGAG GTCTCAAAATGAGAT GGTCGAAATC
+BD_RS10715                   -    101  1.27e-08 AGCGACGTGA GTATCAGAATGAGAC TTTAAGTCCA
+BD_RS14800                   -    212  1.90e-08 AATTGAATCA GTCTCAACATGAGAC TTGATTCTGG
+BD_RS09390                   +     69  1.90e-08 ACTGGTTGCG GTCTCAGATTGAGAC AAACGGGGAA
+BD_RS06975                   -    210  5.19e-08 CCTTACTCCT GTCTCACAATGAGAT TTCGCGACCA
+BD_RS12890                   +    233  5.96e-08 ACAAATCACT GTCACAAAATGAGAC TTTACACAAA
+BD_RS12885                   -    208  5.96e-08 ACAAATCACT GTCACAAAATGAGAC TTTACACAAA
+BD_RS08755                   -    263  1.09e-07 GCAGAAGTCC GTCTCAACTTGAGAC AGACCTTGGG
+BD_RS12335                   +    142  1.55e-07 TAGTTTACCT GTCCCAAAACAAGAC TGAGCTCCGT
+BD_RS10625                   -     32  1.74e-07 AGGTCCCTGT GTTTCAGAACGAGAC TCTGGCTATG
+BD_RS08855                   +    201  1.99e-07 AAAGGCCGGT GTCCCAAAGCGAGAC AATCCGCAGA
+BD_RS09600                   +     98  2.29e-07 CCAGAAGTCC GTCTCGAAATAAGAC AGTCTCAATA
+BD_RS14050                   +    237  2.54e-07 TCAAAACGAC GTCTTAAAATAAGAC CTTTGTCTCA
+BD_RS04565                   +    175  2.54e-07 GGCGATCAGT GTCTCAGTATAAGAC ACGTATTTGA
+BD_RS05650                   +     70  2.83e-07 GGCGTTTGTC GTCTCACAGTGAGAT GATCATAATA
+BD_RS15500                   +    235  3.10e-07 CATTCAAACT GTCTCAGACTGAGAT TGAAGGCCCG
+BD_RS13290                   +    239  3.10e-07 CTGAGTTTCT ATCTCAATATGAGAC GCCAGCGCAT
+BD_RS11180                   -    270  3.45e-07 GTTATCGGCC GTTTCAAAACAAGAC TTAATAAATT
+BD_RS00730                   +    167  4.48e-07 CAGAATATAA GTCCTAGAATGAGAC ATGCGCCCCA
+BD_RS03605                   -    268  6.05e-07 GTTTAAAGGG GTCTTAGAGTGAGAC AAGTCCTGAT
+BD_RS14040                   -    172  7.28e-07 TTGTCGCGGC GTATCAAAGCGAGAT ATTCAAATTG
+BD_RS12070                   +     85  8.17e-07 TGAGACCTCA GTCTAAAACCGAGAC GGGTGACAAA
+BD_RS00390                   +    293  9.19e-07 CTCTTTCATC ATATCAATATGAGAC AAATTTTTAC
+BD_RS17655                   +    202  1.01e-06 CTGAAATTTA GCCTCAAAATAAGAC ATATAATAGC
+BD_RS09580                   -    188  1.01e-06 AACGGGAAGT GTCTAAAACTAAGAC GGCTTCTTGT
+BD_RS18175                   +    131  1.21e-06 AACTTCTTTT GTCTCAAAATAAGTC CCAAAATAAA
+BD_RS04845                   +    157  1.21e-06 TCAGAAAGGT ATCTCAGAGTAAGAC ACCATGAATG
+BD_RS17565                   +     65  1.33e-06 GAGGAACGAT GTCCAGAAATGAGAC AAAAGCCAAG
+BD_RS08440                   +    155  1.33e-06 GACCTTTTTC ATCCCAAAACAAGAC AAAGACTCTG
+BD_RS01880                   +    160  1.33e-06 GTCCAGAAAT GTAAAAAAATGAGAC GTATCACTTT
+BD_RS14395                   -    113  1.47e-06 GACGTTTTCG GGCTCACATTGAGAC GTTTCAGAAA
+BD_RS00350                   +     90  1.47e-06 AGCAAACCCT GTGCCAATATGAGAC AGTCCTGAAA
+BD_RS04180                   -    321  1.62e-06 ATAAACGGTG ATTCCAGAATGAGAC GTGCTTTTTG
+BD_RS04175                   +    133  1.62e-06 ATAAACGGTG ATTCCAGAATGAGAC GTGCTTTTTG
+BD_RS16165                   -    269  1.78e-06 CACACTCCTT GTAGAAAAATGAGAC ACTCTTCATA
+BD_RS16160                   +    194  1.78e-06 CACACTCCTT GTAGAAAAATGAGAC ACTCTTCATA
+BD_RS15145                   -    215  2.08e-06 GGAATCGAAC GTATAAACTTGAGAC GAAATTGGGA
+BD_RS06515                   +    163  2.27e-06 TGCGGGGGCT GTTTCACCTTGAGAC ACTGAGAAAT
+BD_RS02355                   +     75  3.00e-06 ACCTACGTTT GTATCAACTCAAGAC ACCAAATAAT
+BD_RS15435                   +    132  4.87e-06 CAAACCGTCA GACTCAGAACGAGAT AGTAAGTGGG
+BD_RS07245                   +    140  4.87e-06 CTCGAATTGG ATATCACAGTGAGAT TGTATGGGAC
+BD_RS05755                   -    277  6.58e-06 TGAAACCAGT GTATCAAATCGACAC ACAGGTTTTA
+BD_RS14565                   +    276  7.14e-06 CGACTTCAGC GTGTCGGTATGAGAC TCTGAATACC
+BD_RS04635                   -    314  7.14e-06 ACGAATGTGC GTATCTGATTGAGAT CTAATTGTTC
+BD_RS04630                   +    178  7.14e-06 ACGAATGTGC GTATCTGATTGAGAT CTAATTGTTC
+BD_RS12285                   +    212  7.72e-06 TGAGACATAA GTATCACCTCGAGAT GGAATCACGC
+BD_RS06055                   -    184  7.72e-06 AAATTTGTTT GTTCTAGAGTGAGAC AAGCGGGCGC
+BD_RS17630                   +    210  8.29e-06 TAGTTCAATA GTCCAGAAACAAGAC CGATAGCAAT
+BD_RS14890                   +    277  1.02e-05 GCACCGGACT GGGTCACAATAAGAC GAACTATCTA
+BD_RS17735                   +    195  1.10e-05 AGAAAAAACT GTCTCACACCGAGAA GTCTCATACC
+BD_RS02775                   +    234  1.27e-05 GACAGAAGTC GTCCCAATATACGAC TTCCCTCGAC
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GTCTCARAATGAGAC MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+BD_RS02855                        6.2e-09  235_[-1]_101
+BD_RS05830                        9.8e-09  198_[-1]_138
+BD_RS05705                        9.8e-09  103_[-1]_233
+BD_RS02580                        9.8e-09  48_[-1]_288
+BD_RS10715                        1.3e-08  100_[-1]_66
+BD_RS14800                        1.9e-08  211_[-1]_125
+BD_RS09390                        1.9e-08  68_[+1]_98
+BD_RS06975                        5.2e-08  209_[-1]_127
+BD_RS12890                          6e-08  232_[+1]_104
+BD_RS12885                          6e-08  207_[-1]_129
+BD_RS08755                        1.1e-07  262_[-1]_74
+BD_RS12335                        1.5e-07  141_[+1]_195
+BD_RS10625                        1.7e-07  31_[-1]_305
+BD_RS08855                          2e-07  200_[+1]_136
+BD_RS09600                        2.3e-07  97_[+1]_69
+BD_RS14050                        2.5e-07  236_[+1]_100
+BD_RS04565                        2.5e-07  174_[+1]_162
+BD_RS05650                        2.8e-07  69_[+1]_97
+BD_RS15500                        3.1e-07  234_[+1]_102
+BD_RS13290                        3.1e-07  238_[+1]_98
+BD_RS11180                        3.4e-07  269_[-1]_67
+BD_RS00730                        4.5e-07  166_[+1]_170
+BD_RS03605                        6.1e-07  267_[-1]_69
+BD_RS14040                        7.3e-07  171_[-1]_165
+BD_RS12070                        8.2e-07  84_[+1]_82
+BD_RS00390                        9.2e-07  292_[+1]_44
+BD_RS17655                          1e-06  201_[+1]_135
+BD_RS09580                          1e-06  187_[-1]_149
+BD_RS18175                        1.2e-06  130_[+1]_206
+BD_RS04845                        1.2e-06  156_[+1]_180
+BD_RS17565                        1.3e-06  64_[+1]_102
+BD_RS08440                        1.3e-06  154_[+1]_182
+BD_RS01880                        1.3e-06  159_[+1]_177
+BD_RS14395                        1.5e-06  112_[-1]_54
+BD_RS00350                        1.5e-06  89_[+1]_247
+BD_RS04180                        1.6e-06  320_[-1]_16
+BD_RS04175                        1.6e-06  132_[+1]_204
+BD_RS16165                        1.8e-06  268_[-1]_68
+BD_RS16160                        1.8e-06  193_[+1]_143
+BD_RS15145                        2.1e-06  214_[-1]_122
+BD_RS06515                        2.3e-06  162_[+1]_174
+BD_RS02355                          3e-06  74_[+1]_262
+BD_RS15435                        4.9e-06  131_[+1]_205
+BD_RS07245                        4.9e-06  139_[+1]_197
+BD_RS05755                        6.6e-06  276_[-1]_60
+BD_RS14565                        7.1e-06  275_[+1]_61
+BD_RS04635                        7.1e-06  313_[-1]_23
+BD_RS04630                        7.1e-06  177_[+1]_159
+BD_RS12285                        7.7e-06  211_[+1]_125
+BD_RS06055                        7.7e-06  183_[-1]_153
+BD_RS17630                        8.3e-06  209_[+1]_127
+BD_RS14890                          1e-05  276_[+1]_60
+BD_RS17735                        1.1e-05  194_[+1]_142
+BD_RS02775                        1.3e-05  233_[+1]_103
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GTCTCARAATGAGAC MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF GTCTCARAATGAGAC width=15 seqs=54
+BD_RS02855               (  236) GTCTCACAATGAGAC  1 
+BD_RS05830               (  199) GTCTCAAAATGAGAT  1 
+BD_RS05705               (  104) GTCTCAAAATGAGAT  1 
+BD_RS02580               (   49) GTCTCAAAATGAGAT  1 
+BD_RS10715               (  101) GTATCAGAATGAGAC  1 
+BD_RS14800               (  212) GTCTCAACATGAGAC  1 
+BD_RS09390               (   69) GTCTCAGATTGAGAC  1 
+BD_RS06975               (  210) GTCTCACAATGAGAT  1 
+BD_RS12890               (  233) GTCACAAAATGAGAC  1 
+BD_RS12885               (  208) GTCACAAAATGAGAC  1 
+BD_RS08755               (  263) GTCTCAACTTGAGAC  1 
+BD_RS12335               (  142) GTCCCAAAACAAGAC  1 
+BD_RS10625               (   32) GTTTCAGAACGAGAC  1 
+BD_RS08855               (  201) GTCCCAAAGCGAGAC  1 
+BD_RS09600               (   98) GTCTCGAAATAAGAC  1 
+BD_RS14050               (  237) GTCTTAAAATAAGAC  1 
+BD_RS04565               (  175) GTCTCAGTATAAGAC  1 
+BD_RS05650               (   70) GTCTCACAGTGAGAT  1 
+BD_RS15500               (  235) GTCTCAGACTGAGAT  1 
+BD_RS13290               (  239) ATCTCAATATGAGAC  1 
+BD_RS11180               (  270) GTTTCAAAACAAGAC  1 
+BD_RS00730               (  167) GTCCTAGAATGAGAC  1 
+BD_RS03605               (  268) GTCTTAGAGTGAGAC  1 
+BD_RS14040               (  172) GTATCAAAGCGAGAT  1 
+BD_RS12070               (   85) GTCTAAAACCGAGAC  1 
+BD_RS00390               (  293) ATATCAATATGAGAC  1 
+BD_RS17655               (  202) GCCTCAAAATAAGAC  1 
+BD_RS09580               (  188) GTCTAAAACTAAGAC  1 
+BD_RS18175               (  131) GTCTCAAAATAAGTC  1 
+BD_RS04845               (  157) ATCTCAGAGTAAGAC  1 
+BD_RS17565               (   65) GTCCAGAAATGAGAC  1 
+BD_RS08440               (  155) ATCCCAAAACAAGAC  1 
+BD_RS01880               (  160) GTAAAAAAATGAGAC  1 
+BD_RS14395               (  113) GGCTCACATTGAGAC  1 
+BD_RS00350               (   90) GTGCCAATATGAGAC  1 
+BD_RS04180               (  321) ATTCCAGAATGAGAC  1 
+BD_RS04175               (  133) ATTCCAGAATGAGAC  1 
+BD_RS16165               (  269) GTAGAAAAATGAGAC  1 
+BD_RS16160               (  194) GTAGAAAAATGAGAC  1 
+BD_RS15145               (  215) GTATAAACTTGAGAC  1 
+BD_RS06515               (  163) GTTTCACCTTGAGAC  1 
+BD_RS02355               (   75) GTATCAACTCAAGAC  1 
+BD_RS15435               (  132) GACTCAGAACGAGAT  1 
+BD_RS07245               (  140) ATATCACAGTGAGAT  1 
+BD_RS05755               (  277) GTATCAAATCGACAC  1 
+BD_RS14565               (  276) GTGTCGGTATGAGAC  1 
+BD_RS04635               (  314) GTATCTGATTGAGAT  1 
+BD_RS04630               (  178) GTATCTGATTGAGAT  1 
+BD_RS12285               (  212) GTATCACCTCGAGAT  1 
+BD_RS06055               (  184) GTTCTAGAGTGAGAC  1 
+BD_RS17630               (  210) GTCCAGAAACAAGAC  1 
+BD_RS14890               (  277) GGGTCACAATAAGAC  1 
+BD_RS17735               (  195) GTCTCACACCGAGAA  1 
+BD_RS02775               (  234) GTCCCAATATACGAC  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GTCTCARAATGAGAC MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 15 n= 102233 bayes= 12.0805 E= 1.0e-030 
+  -104  -1240    190  -1240 
+  -384   -366   -266    180 
+   -15    134   -207   -126 
+  -226    -20   -266    140 
+   -85    173  -1240   -184 
+   174  -1240   -166   -284 
+   106    -49     25  -1240 
+   155   -107  -1240   -126 
+   120   -166    -85    -52 
+ -1240      4  -1240    151 
+    -4  -1240    166  -1240 
+   188   -366  -1240  -1240 
+ -1240   -366    207  -1240 
+   188  -1240  -1240   -384 
+  -384    170  -1240    -26 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GTCTCARAATGAGAC MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 15 nsites= 54 E= 1.0e-030 
+ 0.129630  0.000000  0.870370  0.000000 
+ 0.018519  0.018519  0.037037  0.925926 
+ 0.240741  0.592593  0.055556  0.111111 
+ 0.055556  0.203704  0.037037  0.703704 
+ 0.148148  0.777778  0.000000  0.074074 
+ 0.888889  0.000000  0.074074  0.037037 
+ 0.555556  0.166667  0.277778  0.000000 
+ 0.777778  0.111111  0.000000  0.111111 
+ 0.611111  0.074074  0.129630  0.185185 
+ 0.000000  0.240741  0.000000  0.759259 
+ 0.259259  0.000000  0.740741  0.000000 
+ 0.981481  0.018519  0.000000  0.000000 
+ 0.000000  0.018519  0.981481  0.000000 
+ 0.981481  0.000000  0.000000  0.018519 
+ 0.018519  0.759259  0.000000  0.222222 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif GTCTCARAATGAGAC MEME-1 regular expression
+--------------------------------------------------------------------------------
+GT[CA][TC]CA[AG]AA[TC][GA]AGA[CT]
+--------------------------------------------------------------------------------
+
+
+
+
+Time 193.77 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+MOTIF HCYVGACCWWGGTCCWGHWTB MEME-2	width =  21  sites = 124  llr = 1227  E-value = 2.9e-028
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif HCYVGACCWWGGTCCWGHWTB MEME-2 Description
+--------------------------------------------------------------------------------
+Simplified        A  2224261156211::612422
+pos.-specific     C  4854:297::2:1981:3223
+probability       G  1::261:11169::1:9:212
+matrix            T  313121:1431:7:23:4354
+
+         bits    2.1                      
+                 1.9                      
+                 1.7            * *       
+                 1.5            * *  *    
+Relative         1.3       *    * *  *    
+Entropy          1.0  *    *    * ** *    
+(14.3 bits)      0.8  *    *    * ** *    
+                 0.6  *  * **** **** *    
+                 0.4  ** *************    
+                 0.2 ****************** * 
+                 0.0 ---------------------
+
+Multilevel           CCCAGACCAAGGTCCAGTATT
+consensus            T TC    TT     T CTCC
+sequence             A AG             A AG
+                                          
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif HCYVGACCWWGGTCCWGHWTB MEME-2 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value                    Site       
+-------------            ------  ----- ---------            ---------------------
+BD_RS00730                   +    188  1.59e-09 AGACATGCGC CCCAGTCCTTGGTCCAGCTTT GCACGCTCTT
+BD_RS07275                   -    231  3.87e-09 AAATGCTGGA CCCAGACCAGGGTCCAGTATG TATTTTTTAG
+BD_RS07270                   +    175  3.87e-09 AAATGCTGGA CCCAGACCAGGGTCCAGTATG TATTTTTTAG
+BD_RS01880                   -     13  3.90e-08 AAACCCTGTA TCTAGCCCTTGGTCCTGTATC AAACAGGCAT
+BD_RS02765                   -     16  5.50e-08 CCTGCACTTT TCAATACCAAGGTCCAGTCCC ACCCAACGTC
+BD_RS00570                   +    150  6.50e-08 CAACACAGGA CCCCAACCTAGGTCCAAATTT CTAAACAAAA
+BD_RS03605                   +    238  7.68e-08 AGGAAAAAAT CCCGGTCCAAGGTCCTGCTAA TCAGGACTTG
+BD_RS00165                   -    190  7.68e-08 AAAGCCCCAA ACAAGTCCAAGGTCCAGTTCG GCCTTAGGAT
+BD_RS00130                   +     55  1.24e-07 GGACGCAACA CCTAGACCAAAGACCAGCAAG AAAGCCGTGT
+BD_RS14075                   +    208  1.46e-07 AAGCGCCCCG CCCCTCCCTTGGTCCCGTATT CTTGGTCGCC
+BD_RS14070                   -    198  1.46e-07 AAGCGCCCCG CCCCTCCCTTGGTCCCGTATT CTTGGTCGCC
+BD_RS17765                   -    159  1.70e-07 GCAATGATTA ACCAGATCAAGGTCCTGAATT TAGTTGAATT
+BD_RS13815                   +    228  1.98e-07 TGTTACGAAG GCCCGCCCAAGGTCCTGCCCG GTGGCAGCTT
+BD_RS13810                   -    113  1.98e-07 TGTTACGAAG GCCCGCCCAAGGTCCTGCCCG GTGGCAGCTT
+BD_RS15145                   +    185  2.67e-07 CAGTTTATCA GCTGGTCCTAGGTCCAGATTT CCCAATTTCG
+BD_RS14625                   -    177  3.58e-07 AAGGTCCAGT CAAAGACCTTGGTCTTGTTTT GCGGACAGCG
+BD_RS14620                   +    210  3.58e-07 AAGGTCCAGT CAAAGACCTTGGTCTTGTTTT GCGGACAGCG
+BD_RS03665                   +    161  5.47e-07 TTGATCTCTT CCTCTACCTTGGTCGTGTTTT CCTGTTCAGC
+BD_RS02650                   -    199  5.47e-07 AAGATCTGTT CACAGGCCAAGGTCCGGCATT CGGCCGCGAC
+BD_RS13005                   +    240  7.20e-07 ACCTTAAGAA CCCCGACCATCATCCAGTGAT CTGACTTATG
+BD_RS09635                   +    203  7.20e-07 AGGTCTTTTG TTACTACCTAGGTCCAGTCTT AGTACCTTGG
+BD_RS09315                   +    218  7.20e-07 TGGGAACAGA CACAGTCCAACGTCCAGCAAA CTTCATCTTT
+BD_RS04295                   +     28  7.20e-07 GACTCAGTCA CCCGGTCCTTTGTCTAGTATT GAGAATCTTA
+BD_RS14735                   -    100  9.41e-07 GAAGAAGTCA TCCCGCCGAAGGTCGAGCTTC CCTTTGAATT
+BD_RS15865                   -    159  1.07e-06 TTAATGAAAG GCCCGACCATTGTCCCGCAAT GAGGCGCTAA
+BD_RS13225                   +    168  1.22e-06 AGTTATCTAG ACCCACCCTAGGACCTGCACC CATGGCTCTT
+BD_RS03785                   +    197  1.22e-06 GGTGTGTCCA CACAACCCTAAGTCCTGTATC AGAGTGGGGC
+BD_RS02925                   -     35  1.58e-06 AGTCCCGCGC TCAGAACGAAGGTCCTGAATC GACCACTCTG
+BD_RS00515                   +    177  1.58e-06 CAATGTTTAA CACAACCCTAGGTCTAGTGTT ACTGGCAGCG
+BD_RS12285                   +    246  1.79e-06 CTAACCCGAA TACCTTCAAAGGTCCAGCATT GACGGGGCCC
+BD_RS07210                   +     17  1.79e-06 ACCGCCATCG CCTCGACCAAAATCCAGCCCA CTCCTCCAAC
+BD_RS02230                   -    232  1.79e-06 ATGCCCCCCG CCCCGACCAAGGTCGAAATAA AAAGGGCCGT
+BD_RS14900                   +    132  2.29e-06 GATCTGCAGC CCAAGACCTTGGACTTGTGAT CAGGGAAAGC
+BD_RS14395                   +     46  2.29e-06 CTTAACTCAC AATCGACATTGGTCCTGAATT CGTAACAATT
+BD_RS13180                   +     78  2.59e-06 GCAGTGATAG CACAGACCTTTGCCCAGTTCC TGCTTCCACC
+BD_RS11180                   -    213  2.59e-06 ACAAAAACAA CCCCGACCAAAGTCCCACAGC GACAACGAAG
+BD_RS09995                   +    228  2.59e-06 TTATTGAGAA AACAGACAAAGGTCGAGCATC TTTTTTGTTT
+BD_RS09580                   +    217  2.59e-06 CCCGTTCGCA CACCCACCAAGGTCTAGCACC TCATTGCTCT
+BD_RS06810                   +    225  2.59e-06 ACTGCTTTCA ACAATACAAAGGTCCTGAAAT CCCTGTCTGG
+BD_RS18165                   -    245  2.59e-06 ACTGCTTTCA ACAATACAAAGGTCCTGAAAT CCCTGTCTGG
+BD_RS00490                   -    133  2.59e-06 ACCGCGTGGG CCCAGACTAATGCCCAGAACG TCTATATCAG
+BD_RS05755                   -     80  2.92e-06 GGTGCTTTCA ACCAGACGGAAGTCCTGTGTC TGTGCTGCCT
+BD_RS11430                   +    225  3.29e-06 TCAGAGAGGA TCTGGACCATGGTCCTCTCTT TGTGGCCAGT
+BD_RS07835                   +    198  3.29e-06 ACTTCGTTTA GCAATCCCAAGGTCCAGCCGT ACAGAAAGGA
+BD_RS05640                   +    158  3.29e-06 GGGATTTTTG GACCGACAAAAGTCCAGTGTT TTGGCCTGCT
+BD_RS18395                   -    144  3.71e-06 CACGTAGCAC TCTCGACCTATAACCAGCTTT TTTCACTCTG
+BD_RS05850                   +    213  3.71e-06 CACGTAGCAC TCTCGACCTATAACCAGCTTT TTTCACTCTG
+BD_RS04845                   +    222  3.71e-06 TGTGATTTAG ACCGGACCTTCGACTTGTTTC CCGGGCCGGG
+BD_RS16485                   -     95  4.67e-06 ACAATGAAGT CCAGGATCGAAGTCCTGCTTT TACTGGCTCT
+BD_RS15885                   -    207  4.67e-06 AATATCTGTT TACGGACCTTGGACCTGCCAA TAAAAAAACC
+BD_RS14810                   +    217  4.67e-06 AGTCTCAGCT CCCCTACCAAAGCCTTGTACC CTAACACATA
+BD_RS07245                   -    155  4.67e-06 GCAAAGGCAG TCCCGACCAATGTCCCATACA ATCTCACTGT
+BD_RS01415                   -    236  4.67e-06 ACGCCCGGCA ACTGGCCTATGGCCCAGTTTC AAAGTCTTGA
+BD_RS17375                   -    104  5.24e-06 GACTTGCTTG TCCGGACCTACGTCGAAAATC TTCGAGCATT
+BD_RS15435                   +     44  5.24e-06 GACCATGATG ATCAGACTTAAGTCCAGCGTG ACTTTGCGGG
+BD_RS02630                   -     94  5.24e-06 GTGTTTTGCC ACAAATCTGAGGTCCAGTTTT CACGCACTCA
+BD_RS15240                   +    246  5.86e-06 AGTCATTGGC CCTCGGCGAAGGTCCTGTTGG CATCCGTGTT
+BD_RS09600                   +     75  5.86e-06 GCTGAGATCG TCTATACCTACGACCAGAAGT CCGTCTCGAA
+BD_RS05450                   -    209  5.86e-06 GCGATACAAG CATGGCCCAAGGGCCTGTGTT CTGTTAAGCC
+BD_RS04500                   -    216  5.86e-06 TTTCTTGAAC AATGGACGAAGGTCCAGACCG ATCTCGGTCA
+BD_RS16155                   -    306  6.55e-06 TTTGAGGGAC TCCCAAACGACGTCCTGCAAT TGCATACCCA
+BD_RS16150                   +    140  6.55e-06 TTTGAGGGAC TCCCAAACGACGTCCTGCAAT TGCATACCCA
+BD_RS09590                   -    207  6.55e-06 CAAATTAAAA TCAGGACCAGAGTCTAGCGCT CAAAGACACG
+BD_RS07090                   -    268  6.55e-06 AATCAGTTTG CCAAAGACAAGGTCCAGAACG AAAGATCAAT
+BD_RS07085                   +    235  6.55e-06 AATCAGTTTG CCAAAGACAAGGTCCAGAACG AAAGATCAAT
+BD_RS12070                   +     49  7.32e-06 ACCTTGCAGA ACACGCCTATTGTCCAGTGAT ATTCCTGAGA
+BD_RS00690                   +    293  8.17e-06 GGAAGGGAGA ACTCGACGATGGTCCAACGAG TTTGTCTGAC
+BD_RS03650                   -    240  9.10e-06 GGCTACAGGA CCGAAGCCTAGGTCCAGCCTT GCCTTTATAG
+BD_RS15600                   +    230  1.01e-05 CCCTATCCGC CCTAGACCGAGGCACTGTTTC GCCGTACAGA
+BD_RS14165                   +     67  1.13e-05 ATTCTGTTTT CCTATCACAAGGACCTGATTG GCTATTCCCG
+BD_RS09395                   +    224  1.25e-05 GCTGTTTTTG TCATAACTAAGGTCCAGAGAC CGCAAGAATT
+BD_RS04565                   -    197  1.39e-05 TGTTCCGAAT CTTGGTCCAAAGTCCTGCTCA AATACGTGTC
+BD_RS00390                   +    233  1.39e-05 CTTAGATCTG GCTGGTCTATGGCCCAGTTTT GAGTTGGCAC
+BD_RS00240                   -     17  1.39e-05 GCCATCTTCA TTACGACCTTCGACCAGAACC TGGACCTGAA
+BD_RS15130                   +    187  1.54e-05 AGATTATGAA TCTGGACTGTCGACCAGCATA TTTCTCACAT
+BD_RS15125                   -    174  1.54e-05 AGATTATGAA TCTGGACTGTCGACCAGCATA TTTCTCACAT
+BD_RS13855                   -    204  1.54e-05 CACCCCCAAA TCTAAGCCTTGGTACAGTTTC GAGTCTCACT
+BD_RS13850                   +    221  1.54e-05 CACCCCCAAA TCTAAGCCTTGGTACAGTTTC GAGTCTCACT
+BD_RS01425                   +    233  1.54e-05 GCAGGTACCT TTTGGACCTTGATCCAGATTG GCGGAGGGGC
+BD_RS14040                   +      3  1.70e-05         CT GATAGACGATGGTCTTGTTTT CAACCACTTT
+BD_RS08060                   +    150  1.70e-05 GCCTATTAAA ACCAGACCTTTGACCAAAACA TCTTTTCCAG
+BD_RS02785                   +    156  1.70e-05 GCATAAGATT CCCGGCAGGAGGTCCAGCAAA TCAGGACCCT
+BD_RS02160                   -     42  1.70e-05 TGCTGCTTTG CCCCTGCTAAAGTCCAGCCGG CAAGACGCGT
+BD_RS00405                   +    233  1.70e-05 CCGACAAGGT TCCGTACTAAAGCCCAGTAAA TAGTTTTGGG
+BD_RS14865                   +    234  1.88e-05 AGAGGGCTAG CCCCTCTTTTGGTCCTGATTT CCGCGTAAAT
+BD_RS10535                   -    215  2.08e-05 CCCTCTATTA AACCAACAGTGGTCCAGCGAT GAAAGTCTAG
+BD_RS09370                   +     43  2.53e-05 AATAACCTTC ACCTGACTTAGGACCTGTGAA GGTCAGCTGA
+BD_RS05130                   -    162  2.79e-05 GTTGGACCGG TCTGGAAGATGGTCTAGAGTC TTGCGGTATG
+BD_RS02580                   +    218  2.79e-05 TTGGAAATCT TCAAGTCCGTCGACCAGACCC AGCCTAACAA
+BD_RS02420                   +    201  2.79e-05 GATTTTTTTT CCTGAACAAAGGTCTGGCTTG GAACCTTTTT
+BD_RS05865                   +    149  3.07e-05 ACATGATCAA CACCGAACAAGATCCGGTTCT GATCAAGCGC
+BD_RS01720                   +     39  3.07e-05 GTTTTTTTAT TACAGACCAAAGTTCTGTCTC AATTCGGGAA
+BD_RS14860                   -    231  3.37e-05 AAAAACACCA ACATTACCATCGTCTAGAACG CGTGAAAAAG
+BD_RS14855                   +    185  3.37e-05 AAAAACACCA ACATTACCATCGTCTAGAACG CGTGAAAAAG
+BD_RS15345                   -    117  3.70e-05 CAATCACAAA TTCAGACGATGGTACAGCCTG ACAGGTACGA
+BD_RS04945                   +      6  3.70e-05      GCTTT CCCATCCCATCGTCGAGGCAT AGACCATATA
+BD_RS04630                   -    101  3.70e-05 CGAGGTTTTG AAACAACCGAAGTCCCGCGTC AGCCGCAGGC
+BD_RS15500                   +    178  4.07e-05 CTCTGGATTA TCCCGACCATGGCATTGCAAA GTATTCCGTG
+BD_RS12250                   -    227  4.07e-05 ACAAAAGTTT ACTATTCCTTAGTCTAGACCC TGCCAACAGG
+BD_RS05650                   +     36  4.07e-05 TGAAAAAGGC CCTCGACTAGAGTCCCGGATG TATGGCGTTT
+BD_RS12710                   +     71  4.46e-05 TCCGTCATAT TCCTGACCTACAGCCTGTATT AATTTGAGAA
+BD_RS10775                   +    212  4.46e-05 AATAGCCAAA TCCAACCATAGGTCTAGGTTA TATCCTGAAA
+BD_RS14180                   +    190  4.88e-05 TATAACACAC ACCAGTCCAGGGCCCGGCCCT CGGGCCACGC
+BD_RS11005                   +    179  4.88e-05 ACAAGAGATT TACGGACCTTAGGCCAACTTA TGTGAGAATT
+BD_RS16165                   +    182  5.34e-05 TTCATGAAGT CCCCTTATTATGTCCAGTCTA GTATTCGGAA
+BD_RS16160                   -    275  5.34e-05 TTCATGAAGT CCCCTTATTATGTCCAGTCTA GTATTCGGAA
+BD_RS01525                   +    190  5.34e-05 CCTAATAGAG GTCCACCCATAGTCCAGCCAG TCTGGAGTCT
+BD_RS09640                   -    194  5.84e-05 ACTAGTTTCA CCTCGACAAAGGCCCTAAAGC ATCCCTAGAA
+BD_RS08345                   -    228  5.84e-05 AAGAAAAACC CCAAGACCTACGTCTCGGGGT TTTGTGAGTG
+BD_RS02880                   +     81  5.84e-05 TGCGATGGCA ACAAGACCAAGAGCCAATTTA CGAACCATGA
+BD_RS02855                   +    197  5.84e-05 CCAAAGCGAG TTAGGGTCTAGGTCCTGCTTT GATACATTTA
+BD_RS09295                   +     40  6.38e-05 GCTGGCTATG CCAAGCCCGATGTCCGATTCT TTGAATACAC
+BD_RS04045                   -     51  6.38e-05 TAACGGAAAG TCCCGACCAAAGACGACCACG TGTTTCCACA
+BD_RS13350                   -     52  6.97e-05 GCAAAAGGGA TCAGGAACAGGGGCCAGTAGT GCCAGTTCTT
+BD_RS12525                   +     23  6.97e-05 GACGTCAGAA CATCCCCCTAAGACCAGCAAC GCACTCAAAA
+BD_RS12335                   +     11  6.97e-05 CGCAGCCAGC CCAGATCCTATGTCGAGGTTT TTGACAGAAA
+BD_RS10280                   +    189  8.28e-05 GTATCCAGGG ACCCCACCAAGGTCCCAGGTC CTGCATGGTC
+BD_RS00525                   -     64  8.28e-05 GGACGATTGT ACCCGGTCGAGGTCGAGTTAC GGATCAAACC
+BD_RS12750                   +    175  9.02e-05 GCATCATGAC CCTAGACTATCGAACAGAGAT TCGTTGCCAA
+BD_RS02370                   -    219  9.02e-05 TGAGTAATTA TCCCTCACTTCGTCTAGCTGG CGATAACGGC
+BD_RS13835                   -    195  9.81e-05 ATGAAGAGCT TACTAACCTTAGTCCTATTCC TAACTGTTCC
+BD_RS14925                   +    119  1.48e-04 GGGAAATACC TCCTTACCTGCGTCTCGTTCT GAATTTCCGT
+BD_RS06840                   +    237  1.60e-04 TTGAAACAAA ACTCATCCTCGGTCTAGTTAC AAAAAATGGC
+BD_RS02285                   +    206  1.60e-04 CAAACCTAGC CCTAGCACTAAGTCTTAAGTG CTCTGATTTA
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif HCYVGACCWWGGTCCWGHWTB MEME-2 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+BD_RS00730                        1.6e-09  187_[+2]_143
+BD_RS07275                        3.9e-09  230_[-2]_100
+BD_RS07270                        3.9e-09  174_[+2]_156
+BD_RS01880                        3.9e-08  12_[-2]_318
+BD_RS02765                        5.5e-08  15_[-2]_145
+BD_RS00570                        6.5e-08  149_[+2]_181
+BD_RS03605                        7.7e-08  237_[+2]_93
+BD_RS00165                        7.7e-08  189_[-2]_141
+BD_RS00130                        1.2e-07  54_[+2]_276
+BD_RS14075                        1.5e-07  207_[+2]_123
+BD_RS14070                        1.5e-07  197_[-2]_133
+BD_RS17765                        1.7e-07  158_[-2]_172
+BD_RS13815                          2e-07  227_[+2]_103
+BD_RS13810                          2e-07  112_[-2]_218
+BD_RS15145                        2.7e-07  184_[+2]_146
+BD_RS14625                        3.6e-07  176_[-2]_154
+BD_RS14620                        3.6e-07  209_[+2]_121
+BD_RS03665                        5.5e-07  160_[+2]_170
+BD_RS02650                        5.5e-07  198_[-2]_132
+BD_RS13005                        7.2e-07  239_[+2]_91
+BD_RS09635                        7.2e-07  202_[+2]_128
+BD_RS09315                        7.2e-07  217_[+2]_113
+BD_RS04295                        7.2e-07  27_[+2]_133
+BD_RS14735                        9.4e-07  99_[-2]_231
+BD_RS15865                        1.1e-06  158_[-2]_172
+BD_RS13225                        1.2e-06  167_[+2]_163
+BD_RS03785                        1.2e-06  196_[+2]_134
+BD_RS02925                        1.6e-06  34_[-2]_296
+BD_RS00515                        1.6e-06  176_[+2]_154
+BD_RS12285                        1.8e-06  245_[+2]_85
+BD_RS07210                        1.8e-06  16_[+2]_314
+BD_RS02230                        1.8e-06  231_[-2]_99
+BD_RS14900                        2.3e-06  131_[+2]_199
+BD_RS14395                        2.3e-06  45_[+2]_115
+BD_RS13180                        2.6e-06  77_[+2]_253
+BD_RS11180                        2.6e-06  212_[-2]_118
+BD_RS09995                        2.6e-06  227_[+2]_103
+BD_RS09580                        2.6e-06  216_[+2]_114
+BD_RS06810                        2.6e-06  224_[+2]_106
+BD_RS18165                        2.6e-06  244_[-2]_86
+BD_RS00490                        2.6e-06  132_[-2]_198
+BD_RS05755                        2.9e-06  79_[-2]_251
+BD_RS11430                        3.3e-06  224_[+2]_106
+BD_RS07835                        3.3e-06  197_[+2]_133
+BD_RS05640                        3.3e-06  157_[+2]_173
+BD_RS18395                        3.7e-06  143_[-2]_187
+BD_RS05850                        3.7e-06  212_[+2]_118
+BD_RS04845                        3.7e-06  221_[+2]_109
+BD_RS16485                        4.7e-06  94_[-2]_236
+BD_RS15885                        4.7e-06  206_[-2]_124
+BD_RS14810                        4.7e-06  216_[+2]_114
+BD_RS07245                        4.7e-06  154_[-2]_176
+BD_RS01415                        4.7e-06  235_[-2]_95
+BD_RS17375                        5.2e-06  103_[-2]_227
+BD_RS15435                        5.2e-06  43_[+2]_287
+BD_RS02630                        5.2e-06  93_[-2]_67
+BD_RS15240                        5.9e-06  245_[+2]_85
+BD_RS09600                        5.9e-06  74_[+2]_86
+BD_RS05450                        5.9e-06  208_[-2]_122
+BD_RS04500                        5.9e-06  215_[-2]_115
+BD_RS16155                        6.6e-06  305_[-2]_25
+BD_RS16150                        6.6e-06  139_[+2]_191
+BD_RS09590                        6.6e-06  206_[-2]_124
+BD_RS07090                        6.6e-06  267_[-2]_63
+BD_RS07085                        6.6e-06  234_[+2]_96
+BD_RS12070                        7.3e-06  48_[+2]_112
+BD_RS00690                        8.2e-06  292_[+2]_38
+BD_RS03650                        9.1e-06  239_[-2]_91
+BD_RS15600                          1e-05  229_[+2]_101
+BD_RS14165                        1.1e-05  66_[+2]_264
+BD_RS09395                        1.3e-05  223_[+2]_107
+BD_RS04565                        1.4e-05  196_[-2]_134
+BD_RS00390                        1.4e-05  232_[+2]_98
+BD_RS00240                        1.4e-05  16_[-2]_314
+BD_RS15130                        1.5e-05  186_[+2]_144
+BD_RS15125                        1.5e-05  173_[-2]_157
+BD_RS13855                        1.5e-05  203_[-2]_127
+BD_RS13850                        1.5e-05  220_[+2]_110
+BD_RS01425                        1.5e-05  232_[+2]_98
+BD_RS14040                        1.7e-05  2_[+2]_328
+BD_RS08060                        1.7e-05  149_[+2]_181
+BD_RS02785                        1.7e-05  155_[+2]_175
+BD_RS02160                        1.7e-05  41_[-2]_119
+BD_RS00405                        1.7e-05  232_[+2]_98
+BD_RS14865                        1.9e-05  233_[+2]_97
+BD_RS10535                        2.1e-05  214_[-2]_116
+BD_RS09370                        2.5e-05  42_[+2]_288
+BD_RS05130                        2.8e-05  161_[-2]_169
+BD_RS02580                        2.8e-05  217_[+2]_113
+BD_RS02420                        2.8e-05  200_[+2]_130
+BD_RS05865                        3.1e-05  148_[+2]_182
+BD_RS01720                        3.1e-05  38_[+2]_122
+BD_RS14860                        3.4e-05  230_[-2]_100
+BD_RS14855                        3.4e-05  184_[+2]_146
+BD_RS15345                        3.7e-05  116_[-2]_214
+BD_RS04945                        3.7e-05  5_[+2]_325
+BD_RS04630                        3.7e-05  100_[-2]_230
+BD_RS15500                        4.1e-05  177_[+2]_153
+BD_RS12250                        4.1e-05  226_[-2]_104
+BD_RS05650                        4.1e-05  35_[+2]_125
+BD_RS12710                        4.5e-05  70_[+2]_90
+BD_RS10775                        4.5e-05  211_[+2]_119
+BD_RS14180                        4.9e-05  189_[+2]_141
+BD_RS11005                        4.9e-05  178_[+2]_152
+BD_RS16165                        5.3e-05  181_[+2]_149
+BD_RS16160                        5.3e-05  274_[-2]_56
+BD_RS01525                        5.3e-05  189_[+2]_141
+BD_RS09640                        5.8e-05  193_[-2]_137
+BD_RS08345                        5.8e-05  227_[-2]_103
+BD_RS02880                        5.8e-05  80_[+2]_250
+BD_RS02855                        5.8e-05  196_[+2]_134
+BD_RS09295                        6.4e-05  39_[+2]_291
+BD_RS04045                        6.4e-05  50_[-2]_110
+BD_RS13350                          7e-05  51_[-2]_279
+BD_RS12525                          7e-05  22_[+2]_138
+BD_RS12335                          7e-05  10_[+2]_320
+BD_RS10280                        8.3e-05  188_[+2]_142
+BD_RS00525                        8.3e-05  63_[-2]_267
+BD_RS12750                          9e-05  174_[+2]_156
+BD_RS02370                          9e-05  218_[-2]_112
+BD_RS13835                        9.8e-05  194_[-2]_136
+BD_RS14925                        0.00015  118_[+2]_212
+BD_RS06840                        0.00016  236_[+2]_94
+BD_RS02285                        0.00016  205_[+2]_125
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif HCYVGACCWWGGTCCWGHWTB MEME-2 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF HCYVGACCWWGGTCCWGHWTB width=21 seqs=124
+BD_RS00730               (  188) CCCAGTCCTTGGTCCAGCTTT  1 
+BD_RS07275               (  231) CCCAGACCAGGGTCCAGTATG  1 
+BD_RS07270               (  175) CCCAGACCAGGGTCCAGTATG  1 
+BD_RS01880               (   13) TCTAGCCCTTGGTCCTGTATC  1 
+BD_RS02765               (   16) TCAATACCAAGGTCCAGTCCC  1 
+BD_RS00570               (  150) CCCCAACCTAGGTCCAAATTT  1 
+BD_RS03605               (  238) CCCGGTCCAAGGTCCTGCTAA  1 
+BD_RS00165               (  190) ACAAGTCCAAGGTCCAGTTCG  1 
+BD_RS00130               (   55) CCTAGACCAAAGACCAGCAAG  1 
+BD_RS14075               (  208) CCCCTCCCTTGGTCCCGTATT  1 
+BD_RS14070               (  198) CCCCTCCCTTGGTCCCGTATT  1 
+BD_RS17765               (  159) ACCAGATCAAGGTCCTGAATT  1 
+BD_RS13815               (  228) GCCCGCCCAAGGTCCTGCCCG  1 
+BD_RS13810               (  113) GCCCGCCCAAGGTCCTGCCCG  1 
+BD_RS15145               (  185) GCTGGTCCTAGGTCCAGATTT  1 
+BD_RS14625               (  177) CAAAGACCTTGGTCTTGTTTT  1 
+BD_RS14620               (  210) CAAAGACCTTGGTCTTGTTTT  1 
+BD_RS03665               (  161) CCTCTACCTTGGTCGTGTTTT  1 
+BD_RS02650               (  199) CACAGGCCAAGGTCCGGCATT  1 
+BD_RS13005               (  240) CCCCGACCATCATCCAGTGAT  1 
+BD_RS09635               (  203) TTACTACCTAGGTCCAGTCTT  1 
+BD_RS09315               (  218) CACAGTCCAACGTCCAGCAAA  1 
+BD_RS04295               (   28) CCCGGTCCTTTGTCTAGTATT  1 
+BD_RS14735               (  100) TCCCGCCGAAGGTCGAGCTTC  1 
+BD_RS15865               (  159) GCCCGACCATTGTCCCGCAAT  1 
+BD_RS13225               (  168) ACCCACCCTAGGACCTGCACC  1 
+BD_RS03785               (  197) CACAACCCTAAGTCCTGTATC  1 
+BD_RS02925               (   35) TCAGAACGAAGGTCCTGAATC  1 
+BD_RS00515               (  177) CACAACCCTAGGTCTAGTGTT  1 
+BD_RS12285               (  246) TACCTTCAAAGGTCCAGCATT  1 
+BD_RS07210               (   17) CCTCGACCAAAATCCAGCCCA  1 
+BD_RS02230               (  232) CCCCGACCAAGGTCGAAATAA  1 
+BD_RS14900               (  132) CCAAGACCTTGGACTTGTGAT  1 
+BD_RS14395               (   46) AATCGACATTGGTCCTGAATT  1 
+BD_RS13180               (   78) CACAGACCTTTGCCCAGTTCC  1 
+BD_RS11180               (  213) CCCCGACCAAAGTCCCACAGC  1 
+BD_RS09995               (  228) AACAGACAAAGGTCGAGCATC  1 
+BD_RS09580               (  217) CACCCACCAAGGTCTAGCACC  1 
+BD_RS06810               (  225) ACAATACAAAGGTCCTGAAAT  1 
+BD_RS18165               (  245) ACAATACAAAGGTCCTGAAAT  1 
+BD_RS00490               (  133) CCCAGACTAATGCCCAGAACG  1 
+BD_RS05755               (   80) ACCAGACGGAAGTCCTGTGTC  1 
+BD_RS11430               (  225) TCTGGACCATGGTCCTCTCTT  1 
+BD_RS07835               (  198) GCAATCCCAAGGTCCAGCCGT  1 
+BD_RS05640               (  158) GACCGACAAAAGTCCAGTGTT  1 
+BD_RS18395               (  144) TCTCGACCTATAACCAGCTTT  1 
+BD_RS05850               (  213) TCTCGACCTATAACCAGCTTT  1 
+BD_RS04845               (  222) ACCGGACCTTCGACTTGTTTC  1 
+BD_RS16485               (   95) CCAGGATCGAAGTCCTGCTTT  1 
+BD_RS15885               (  207) TACGGACCTTGGACCTGCCAA  1 
+BD_RS14810               (  217) CCCCTACCAAAGCCTTGTACC  1 
+BD_RS07245               (  155) TCCCGACCAATGTCCCATACA  1 
+BD_RS01415               (  236) ACTGGCCTATGGCCCAGTTTC  1 
+BD_RS17375               (  104) TCCGGACCTACGTCGAAAATC  1 
+BD_RS15435               (   44) ATCAGACTTAAGTCCAGCGTG  1 
+BD_RS02630               (   94) ACAAATCTGAGGTCCAGTTTT  1 
+BD_RS15240               (  246) CCTCGGCGAAGGTCCTGTTGG  1 
+BD_RS09600               (   75) TCTATACCTACGACCAGAAGT  1 
+BD_RS05450               (  209) CATGGCCCAAGGGCCTGTGTT  1 
+BD_RS04500               (  216) AATGGACGAAGGTCCAGACCG  1 
+BD_RS16155               (  306) TCCCAAACGACGTCCTGCAAT  1 
+BD_RS16150               (  140) TCCCAAACGACGTCCTGCAAT  1 
+BD_RS09590               (  207) TCAGGACCAGAGTCTAGCGCT  1 
+BD_RS07090               (  268) CCAAAGACAAGGTCCAGAACG  1 
+BD_RS07085               (  235) CCAAAGACAAGGTCCAGAACG  1 
+BD_RS12070               (   49) ACACGCCTATTGTCCAGTGAT  1 
+BD_RS00690               (  293) ACTCGACGATGGTCCAACGAG  1 
+BD_RS03650               (  240) CCGAAGCCTAGGTCCAGCCTT  1 
+BD_RS15600               (  230) CCTAGACCGAGGCACTGTTTC  1 
+BD_RS14165               (   67) CCTATCACAAGGACCTGATTG  1 
+BD_RS09395               (  224) TCATAACTAAGGTCCAGAGAC  1 
+BD_RS04565               (  197) CTTGGTCCAAAGTCCTGCTCA  1 
+BD_RS00390               (  233) GCTGGTCTATGGCCCAGTTTT  1 
+BD_RS00240               (   17) TTACGACCTTCGACCAGAACC  1 
+BD_RS15130               (  187) TCTGGACTGTCGACCAGCATA  1 
+BD_RS15125               (  174) TCTGGACTGTCGACCAGCATA  1 
+BD_RS13855               (  204) TCTAAGCCTTGGTACAGTTTC  1 
+BD_RS13850               (  221) TCTAAGCCTTGGTACAGTTTC  1 
+BD_RS01425               (  233) TTTGGACCTTGATCCAGATTG  1 
+BD_RS14040               (    3) GATAGACGATGGTCTTGTTTT  1 
+BD_RS08060               (  150) ACCAGACCTTTGACCAAAACA  1 
+BD_RS02785               (  156) CCCGGCAGGAGGTCCAGCAAA  1 
+BD_RS02160               (   42) CCCCTGCTAAAGTCCAGCCGG  1 
+BD_RS00405               (  233) TCCGTACTAAAGCCCAGTAAA  1 
+BD_RS14865               (  234) CCCCTCTTTTGGTCCTGATTT  1 
+BD_RS10535               (  215) AACCAACAGTGGTCCAGCGAT  1 
+BD_RS09370               (   43) ACCTGACTTAGGACCTGTGAA  1 
+BD_RS05130               (  162) TCTGGAAGATGGTCTAGAGTC  1 
+BD_RS02580               (  218) TCAAGTCCGTCGACCAGACCC  1 
+BD_RS02420               (  201) CCTGAACAAAGGTCTGGCTTG  1 
+BD_RS05865               (  149) CACCGAACAAGATCCGGTTCT  1 
+BD_RS01720               (   39) TACAGACCAAAGTTCTGTCTC  1 
+BD_RS14860               (  231) ACATTACCATCGTCTAGAACG  1 
+BD_RS14855               (  185) ACATTACCATCGTCTAGAACG  1 
+BD_RS15345               (  117) TTCAGACGATGGTACAGCCTG  1 
+BD_RS04945               (    6) CCCATCCCATCGTCGAGGCAT  1 
+BD_RS04630               (  101) AAACAACCGAAGTCCCGCGTC  1 
+BD_RS15500               (  178) TCCCGACCATGGCATTGCAAA  1 
+BD_RS12250               (  227) ACTATTCCTTAGTCTAGACCC  1 
+BD_RS05650               (   36) CCTCGACTAGAGTCCCGGATG  1 
+BD_RS12710               (   71) TCCTGACCTACAGCCTGTATT  1 
+BD_RS10775               (  212) TCCAACCATAGGTCTAGGTTA  1 
+BD_RS14180               (  190) ACCAGTCCAGGGCCCGGCCCT  1 
+BD_RS11005               (  179) TACGGACCTTAGGCCAACTTA  1 
+BD_RS16165               (  182) CCCCTTATTATGTCCAGTCTA  1 
+BD_RS16160               (  275) CCCCTTATTATGTCCAGTCTA  1 
+BD_RS01525               (  190) GTCCACCCATAGTCCAGCCAG  1 
+BD_RS09640               (  194) CCTCGACAAAGGCCCTAAAGC  1 
+BD_RS08345               (  228) CCAAGACCTACGTCTCGGGGT  1 
+BD_RS02880               (   81) ACAAGACCAAGAGCCAATTTA  1 
+BD_RS02855               (  197) TTAGGGTCTAGGTCCTGCTTT  1 
+BD_RS09295               (   40) CCAAGCCCGATGTCCGATTCT  1 
+BD_RS04045               (   51) TCCCGACCAAAGACGACCACG  1 
+BD_RS13350               (   52) TCAGGAACAGGGGCCAGTAGT  1 
+BD_RS12525               (   23) CATCCCCCTAAGACCAGCAAC  1 
+BD_RS12335               (   11) CCAGATCCTATGTCGAGGTTT  1 
+BD_RS10280               (  189) ACCCCACCAAGGTCCCAGGTC  1 
+BD_RS00525               (   64) ACCCGGTCGAGGTCGAGTTAC  1 
+BD_RS12750               (  175) CCTAGACTATCGAACAGAGAT  1 
+BD_RS02370               (  219) TCCCTCACTTCGTCTAGCTGG  1 
+BD_RS13835               (  195) TACTAACCTTAGTCCTATTCC  1 
+BD_RS14925               (  119) TCCTTACCTGCGTCTCGTTCT  1 
+BD_RS06840               (  237) ACTCATCCTCGGTCTAGTTAC  1 
+BD_RS02285               (  206) CCTAGCACTAAGTCTTAAGTG  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif HCYVGACCWWGGTCCWGHWTB MEME-2 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 21 n= 100319 bayes= 11.381 E= 2.9e-028 
+   -29     79   -169     20 
+   -52    168  -1360   -204 
+   -24    107   -485      4 
+    48     63    -16   -224 
+   -59   -327    139    -52 
+   116    -33   -154    -96 
+  -134    187  -1360   -272 
+  -172    159   -154    -96 
+    93  -1360   -105     51 
+   114   -485   -205     38 
+   -52    -61    125   -134 
+  -204  -1360    200  -1360 
+   -87   -154   -254    146 
+  -246    201  -1360   -504 
+ -1360    168   -169    -59 
+   110   -154   -254     20 
+  -124   -386    190  -1360 
+   -24     57   -227     51 
+    45    -54    -61     28 
+   -34     -5   -169     89 
+   -80     10    -21     57 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif HCYVGACCWWGGTCCWGHWTB MEME-2 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 21 nsites= 124 E= 2.9e-028 
+ 0.217742  0.403226  0.072581  0.306452 
+ 0.185484  0.750000  0.000000  0.064516 
+ 0.225806  0.491935  0.008065  0.274194 
+ 0.370968  0.362903  0.209677  0.056452 
+ 0.177419  0.024194  0.612903  0.185484 
+ 0.596774  0.185484  0.080645  0.137097 
+ 0.104839  0.854839  0.000000  0.040323 
+ 0.080645  0.701613  0.080645  0.137097 
+ 0.508065  0.000000  0.112903  0.379032 
+ 0.588710  0.008065  0.056452  0.346774 
+ 0.185484  0.153226  0.556452  0.104839 
+ 0.064516  0.000000  0.935484  0.000000 
+ 0.145161  0.080645  0.040323  0.733871 
+ 0.048387  0.943548  0.000000  0.008065 
+ 0.000000  0.750000  0.072581  0.177419 
+ 0.572581  0.080645  0.040323  0.306452 
+ 0.112903  0.016129  0.870968  0.000000 
+ 0.225806  0.346774  0.048387  0.379032 
+ 0.362903  0.161290  0.153226  0.322581 
+ 0.209677  0.225806  0.072581  0.491935 
+ 0.153226  0.250000  0.201613  0.395161 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif HCYVGACCWWGGTCCWGHWTB MEME-2 regular expression
+--------------------------------------------------------------------------------
+[CTA]C[CTA][ACG]GACC[AT][AT]GGTCC[AT]G[TCA][AT][TCA][TCG]
+--------------------------------------------------------------------------------
+
+
+
+
+Time 383.13 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+MOTIF NARARGRRGWHYYTATGA MEME-3	width =  18  sites =  56  llr = 559  E-value = 3.1e-003
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif NARARGRRGWHYYTATGA MEME-3 Description
+--------------------------------------------------------------------------------
+Simplified        A  34473263:322119::8
+pos.-specific     C  322::::::14331::::
+probability       G  212168477222111:a1
+matrix            T  22211:::342458:a::
+
+         bits    2.1                 * 
+                 1.9                ** 
+                 1.7                ** 
+                 1.5      *        *** 
+Relative         1.3      *  *     *** 
+Entropy          1.0      ****     ****
+(14.4 bits)      0.8      ****    *****
+                 0.6    ******    *****
+                 0.4    ******    *****
+                 0.2  ********* *******
+                 0.0 ------------------
+
+Multilevel           AAAAGGAGGTCTTTATGA
+consensus            CCG A GATATCC     
+sequence             T         A       
+                     G                 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif NARARGRRGWHYYTATGA MEME-3 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value                   Site     
+-------------            ------  ----- ---------            ------------------
+BD_RS15240                   -     73  2.71e-08 GCAACTATGG CTAAGGAGGTTCTTATGA ACAAAGATAT
+BD_RS10560                   -    220  1.99e-07 AAATAGAGGT GTCAGGAGGTGCTTATGA AGCTTCTACT
+BD_RS01370                   +    107  1.99e-07 CATTCTCAGT AAAGGGAGGTCACTATGA CGACTCTTGA
+BD_RS15175                   +    287  2.90e-07 GAATGATTTT TAATGGAGGTGCTTATGA AAATCTTAGC
+BD_RS10280                   +    287  6.77e-07 GAAAACCCAA GCAAGGAGGATTTTATGG CAGCAGAGTA
+BD_RS16875                   +    287  7.93e-07 AGCGCAAATT TAAAGGAGTCACTTATGA AAAATCTAAA
+BD_RS14625                   +    287  1.08e-06 TAGATAGCAG GCGAAGGAGACTCTATGA AATTTGGCAG
+BD_RS14620                   -    103  1.08e-06 TAGATAGCAG GCGAAGGAGACTCTATGA AATTTGGCAG
+BD_RS08855                   +    287  1.25e-06 CGATAATATC AAGAGGGGGACCTTGTGA AAACCACAGC
+BD_RS04235                   +    287  1.44e-06 CTCTACGTTT AAAAAGGAGTGTTTATGG CGAATCTACC
+BD_RS16495                   +    287  1.66e-06 GACAGTTCCA TATTGGAGGTCTGTATGA AATGGGGACT
+BD_RS12750                   +    287  1.66e-06 TCAGAGGCAA AGAAGGAGGTTGTTATGG CAACTCCCGA
+BD_RS01000                   -    137  1.66e-06 GTCCGAAATG GACAGGAAGGTATTATGA AAAAGAATCT
+BD_RS02285                   -     80  1.90e-06 CCGTTCACCT TATAGGAGGTTTTAATGA AAAAGCTTGT
+BD_RS04105                   -    119  2.49e-06 ACTTCACAAA AAAAGGAGTTCTGCATGA AAACGATTTT
+BD_RS09390                   +    155  2.83e-06 AAGACTCAAA AGCATGAGGTCGTTATGA GATGGAAGT 
+BD_RS18145                   +    287  2.83e-06 GGGTCGCCAT CAAAAGGAGACCCTATGG AACTTCCTCA
+BD_RS03385                   -     20  2.83e-06 GGGTCGCCAT CAAAAGGAGACCCTATGG AACTTCCTCA
+BD_RS17170                   -     33  4.11e-06 ACCGAATAAT ATTAAGGGGTTTTTATGG CTTTCAACTT
+BD_RS04955                   +    287  4.11e-06 GCATAACCAA CGAAAGAAGCATCTATGA AAAGGATTTC
+BD_RS01730                   +    287  4.11e-06 TGAGAAATCC ACTTAGGAGTCTTTATGA GTACATTGAA
+BD_RS09315                   +    287  5.22e-06 AACCGGACTC AGCGGGAGGTTTATATGA AAATTCAAAT
+BD_RS00130                   +    287  5.85e-06 TCACCCAATG AAGGAGAGGATCATATGA AAGGGCTTAT
+BD_RS17765                   -      3  6.55e-06 AGGCAGAAAG TATAAGAGGATTTAATGA AC        
+BD_RS14510                   -     42  6.55e-06 GATTTTTTAA CCTTGGAGTGCTTTATGA AAAAGCTCAT
+BD_RS09350                   +    287  6.55e-06 TTTCCTCTGT GTAGAGGGGGGTCTATGA AGAGTTTGAC
+BD_RS04055                   +    287  6.55e-06 AAATATTCAA AACAGGAGGAAACCATGA AGTTTAATCT
+BD_RS02650                   -    107  7.33e-06 CTGCAAACTT TGAAAGGGTTCGATATGA AGTACGGATT
+BD_RS14810                   +    287  8.17e-06 GTCTCAGAAA CCCAAGGAGGGGTTATGA AGAAGACCAC
+BD_RS13290                   -     93  8.17e-06 TGACTGACAC CAAAGGGGTTCCATGTGA AGCCCGCGTG
+BD_RS05130                   +    287  8.17e-06 CGAAAAAAGC ATGAGGAGGAATCGATGA AAAAACAGTG
+BD_RS10270                   -    178  9.10e-06 CCAGCGGCCC CATAGGAGGAAGTGATGA AGCTTCCGCC
+BD_RS09355                   -    146  9.10e-06 TCTGCTTACA ACAAAGAGGTGCACATGA AATTGCTTTT
+BD_RS12845                   -     79  1.01e-05 CAACTCTTTC AATAGGAAGATTCTGTGA AGACGTTTTT
+BD_RS06710                   -    145  1.12e-05 CCATTATTCT TACAAGAGTGTCGTATGA AACTTTGCCA
+BD_RS03650                   -    143  1.24e-05 CTTAGTGAAA GCAAGAGAGGTGTTATGA GAACGTGGGC
+BD_RS12240                   -    143  1.51e-05 TTTCATATGC CACAGGAGGACCTCGTGA TCGAAGAAAT
+BD_RS02880                   -    106  1.51e-05 ACTCTAAGTT CATAGGAGGACATCATGG TTCGTAAATT
+BD_RS09815                   +    287  1.83e-05 CGTTGATTGA GAGGTGGAGGCCTTATGA AAACACTGAT
+BD_RS10775                   +    287  2.41e-05 AACAACAGAC ATGTAGGAGTATGTATGA AGCATAAAAG
+BD_RS04500                   +    287  2.63e-05 TTATCTTATC GAGAGGAAGACAGGATGA AGCAGTTCTC
+BD_RS09410                   +    287  2.86e-05 AGTCAGCCTG CCGATAAGTTCCCTATGA AAACACATGG
+BD_RS11565                   +    287  3.12e-05 TTTCAAATTG TCGATAAAGTCATTATGA GATTTTTGCT
+BD_RS06975                   -    151  3.12e-05 TCTTCAGGTT GTCAGGAGTCGAATATGA CAGTGCCAGC
+BD_RS06595                   +    287  3.12e-05 CCGCTACAAA CTAAGAGGTGAACTATGA ACTTTCAAGT
+BD_RS15435                   +    287  3.68e-05 AACTACAGAC ATAATAGGGCCTATATGA AGTTGCACCC
+BD_RS14075                   -    122  3.99e-05 AAGGGACTAA TTAGGAGATTATTTATGA AGAGGTTCGT
+BD_RS14070                   +    287  3.99e-05 AAGGGACTAA TTAGGAGATTATTTATGA AGAGGTTCGT
+BD_RS16560                   +    287  4.32e-05 TAGACTCAAG AAAGGGAGGTAGATATGC AAACAGACAT
+BD_RS11265                   +    151  4.32e-05 AACACTCTGC CGGAAGGAGAGTGTATGG GTAAGTTTCA
+BD_RS06520                   +    287  4.67e-05 TTTCCACGAA CAAAGGAGGTTGCAATGC AACGCAAAGG
+BD_RS14800                   +    287  5.04e-05 AAGACGCTAA TCCCGGAGTGCCTTATGA GCTCAACAAC
+BD_RS07090                   -    110  5.04e-05 ACTCTGAGTA TGAAGAGGTCAGCTATGA GGACCTGCTC
+BD_RS02420                   +     76  6.76e-05 ACCCACGTAC TCATAGAATCAATTATGA AGCCGATTCT
+BD_RS15065                   +    149  7.25e-05 GATGTAGCAA GAGTGGGGTTGTGAATGA AGAAGACTCT
+BD_RS13860                   +    194  8.30e-05 CGCTGGTTCT GGGTAAGGGCGTCTATGA AGTCCGGGTG
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif NARARGRRGWHYYTATGA MEME-3 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+BD_RS15240                        2.7e-08  72_[-3]_261
+BD_RS10560                          2e-07  219_[-3]_114
+BD_RS01370                          2e-07  106_[+3]_227
+BD_RS15175                        2.9e-07  286_[+3]_47
+BD_RS10280                        6.8e-07  286_[+3]_47
+BD_RS16875                        7.9e-07  286_[+3]_47
+BD_RS14625                        1.1e-06  286_[+3]_47
+BD_RS14620                        1.1e-06  102_[-3]_231
+BD_RS08855                        1.2e-06  286_[+3]_47
+BD_RS04235                        1.4e-06  286_[+3]_47
+BD_RS16495                        1.7e-06  286_[+3]_47
+BD_RS12750                        1.7e-06  286_[+3]_47
+BD_RS01000                        1.7e-06  136_[-3]_197
+BD_RS02285                        1.9e-06  79_[-3]_254
+BD_RS04105                        2.5e-06  118_[-3]_215
+BD_RS09390                        2.8e-06  154_[+3]_9
+BD_RS18145                        2.8e-06  286_[+3]_47
+BD_RS03385                        2.8e-06  19_[-3]_314
+BD_RS17170                        4.1e-06  32_[-3]_131
+BD_RS04955                        4.1e-06  286_[+3]_47
+BD_RS01730                        4.1e-06  286_[+3]_47
+BD_RS09315                        5.2e-06  286_[+3]_47
+BD_RS00130                        5.9e-06  286_[+3]_47
+BD_RS17765                        6.6e-06  2_[-3]_331
+BD_RS14510                        6.6e-06  41_[-3]_292
+BD_RS09350                        6.6e-06  286_[+3]_47
+BD_RS04055                        6.6e-06  286_[+3]_47
+BD_RS02650                        7.3e-06  106_[-3]_227
+BD_RS14810                        8.2e-06  286_[+3]_47
+BD_RS13290                        8.2e-06  92_[-3]_241
+BD_RS05130                        8.2e-06  286_[+3]_47
+BD_RS10270                        9.1e-06  177_[-3]_156
+BD_RS09355                        9.1e-06  145_[-3]_188
+BD_RS12845                          1e-05  78_[-3]_255
+BD_RS06710                        1.1e-05  144_[-3]_189
+BD_RS03650                        1.2e-05  142_[-3]_191
+BD_RS12240                        1.5e-05  142_[-3]_191
+BD_RS02880                        1.5e-05  105_[-3]_228
+BD_RS09815                        1.8e-05  286_[+3]_47
+BD_RS10775                        2.4e-05  286_[+3]_47
+BD_RS04500                        2.6e-05  286_[+3]_47
+BD_RS09410                        2.9e-05  286_[+3]_47
+BD_RS11565                        3.1e-05  286_[+3]_47
+BD_RS06975                        3.1e-05  150_[-3]_183
+BD_RS06595                        3.1e-05  286_[+3]_47
+BD_RS15435                        3.7e-05  286_[+3]_47
+BD_RS14075                          4e-05  121_[-3]_212
+BD_RS14070                          4e-05  286_[+3]_47
+BD_RS16560                        4.3e-05  286_[+3]_47
+BD_RS11265                        4.3e-05  150_[+3]_13
+BD_RS06520                        4.7e-05  286_[+3]_47
+BD_RS14800                          5e-05  286_[+3]_47
+BD_RS07090                          5e-05  109_[-3]_224
+BD_RS02420                        6.8e-05  75_[+3]_258
+BD_RS15065                        7.2e-05  148_[+3]_15
+BD_RS13860                        8.3e-05  193_[+3]_140
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif NARARGRRGWHYYTATGA MEME-3 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF NARARGRRGWHYYTATGA width=18 seqs=56
+BD_RS15240               (   73) CTAAGGAGGTTCTTATGA  1 
+BD_RS10560               (  220) GTCAGGAGGTGCTTATGA  1 
+BD_RS01370               (  107) AAAGGGAGGTCACTATGA  1 
+BD_RS15175               (  287) TAATGGAGGTGCTTATGA  1 
+BD_RS10280               (  287) GCAAGGAGGATTTTATGG  1 
+BD_RS16875               (  287) TAAAGGAGTCACTTATGA  1 
+BD_RS14625               (  287) GCGAAGGAGACTCTATGA  1 
+BD_RS14620               (  103) GCGAAGGAGACTCTATGA  1 
+BD_RS08855               (  287) AAGAGGGGGACCTTGTGA  1 
+BD_RS04235               (  287) AAAAAGGAGTGTTTATGG  1 
+BD_RS16495               (  287) TATTGGAGGTCTGTATGA  1 
+BD_RS12750               (  287) AGAAGGAGGTTGTTATGG  1 
+BD_RS01000               (  137) GACAGGAAGGTATTATGA  1 
+BD_RS02285               (   80) TATAGGAGGTTTTAATGA  1 
+BD_RS04105               (  119) AAAAGGAGTTCTGCATGA  1 
+BD_RS09390               (  155) AGCATGAGGTCGTTATGA  1 
+BD_RS18145               (  287) CAAAAGGAGACCCTATGG  1 
+BD_RS03385               (   20) CAAAAGGAGACCCTATGG  1 
+BD_RS17170               (   33) ATTAAGGGGTTTTTATGG  1 
+BD_RS04955               (  287) CGAAAGAAGCATCTATGA  1 
+BD_RS01730               (  287) ACTTAGGAGTCTTTATGA  1 
+BD_RS09315               (  287) AGCGGGAGGTTTATATGA  1 
+BD_RS00130               (  287) AAGGAGAGGATCATATGA  1 
+BD_RS17765               (    3) TATAAGAGGATTTAATGA  1 
+BD_RS14510               (   42) CCTTGGAGTGCTTTATGA  1 
+BD_RS09350               (  287) GTAGAGGGGGGTCTATGA  1 
+BD_RS04055               (  287) AACAGGAGGAAACCATGA  1 
+BD_RS02650               (  107) TGAAAGGGTTCGATATGA  1 
+BD_RS14810               (  287) CCCAAGGAGGGGTTATGA  1 
+BD_RS13290               (   93) CAAAGGGGTTCCATGTGA  1 
+BD_RS05130               (  287) ATGAGGAGGAATCGATGA  1 
+BD_RS10270               (  178) CATAGGAGGAAGTGATGA  1 
+BD_RS09355               (  146) ACAAAGAGGTGCACATGA  1 
+BD_RS12845               (   79) AATAGGAAGATTCTGTGA  1 
+BD_RS06710               (  145) TACAAGAGTGTCGTATGA  1 
+BD_RS03650               (  143) GCAAGAGAGGTGTTATGA  1 
+BD_RS12240               (  143) CACAGGAGGACCTCGTGA  1 
+BD_RS02880               (  106) CATAGGAGGACATCATGG  1 
+BD_RS09815               (  287) GAGGTGGAGGCCTTATGA  1 
+BD_RS10775               (  287) ATGTAGGAGTATGTATGA  1 
+BD_RS04500               (  287) GAGAGGAAGACAGGATGA  1 
+BD_RS09410               (  287) CCGATAAGTTCCCTATGA  1 
+BD_RS11565               (  287) TCGATAAAGTCATTATGA  1 
+BD_RS06975               (  151) GTCAGGAGTCGAATATGA  1 
+BD_RS06595               (  287) CTAAGAGGTGAACTATGA  1 
+BD_RS15435               (  287) ATAATAGGGCCTATATGA  1 
+BD_RS14075               (  122) TTAGGAGATTATTTATGA  1 
+BD_RS14070               (  287) TTAGGAGATTATTTATGA  1 
+BD_RS16560               (  287) AAAGGGAGGTAGATATGC  1 
+BD_RS11265               (  151) CGGAAGGAGAGTGTATGG  1 
+BD_RS06520               (  287) CAAAGGAGGTTGCAATGC  1 
+BD_RS14800               (  287) TCCCGGAGTGCCTTATGA  1 
+BD_RS07090               (  110) TGAAGAGGTCAGCTATGA  1 
+BD_RS02420               (   76) TCATAGAATCAATTATGA  1 
+BD_RS15065               (  149) GAGTGGGGTTGTGAATGA  1 
+BD_RS13860               (  194) GGGTAAGGGCGTCTATGA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif NARARGRRGWHYYTATGA MEME-3 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 18 n= 101276 bayes= 11.4258 E= 3.1e-003 
+    19     10    -13    -20 
+    75    -13    -71    -44 
+    69    -39     -1    -73 
+   139   -371    -71    -90 
+    35  -1245    129   -158 
+   -73  -1245    184  -1245 
+   115  -1245     81  -1245 
+    35  -1245    150  -1245 
+ -1245  -1245    165      1 
+    10    -90    -54     69 
+   -31     68    -39    -20 
+   -73     20    -54     63 
+   -90     20    -90     80 
+  -190   -139   -212    156 
+   180  -1245   -171  -1245 
+ -1245  -1245  -1245    191 
+ -1245  -1245    210  -1245 
+   163   -271    -71  -1245 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif NARARGRRGWHYYTATGA MEME-3 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 18 nsites= 56 E= 3.1e-003 
+ 0.303571  0.250000  0.214286  0.232143 
+ 0.446429  0.214286  0.142857  0.196429 
+ 0.428571  0.178571  0.232143  0.160714 
+ 0.696429  0.017857  0.142857  0.142857 
+ 0.339286  0.000000  0.571429  0.089286 
+ 0.160714  0.000000  0.839286  0.000000 
+ 0.589286  0.000000  0.410714  0.000000 
+ 0.339286  0.000000  0.660714  0.000000 
+ 0.000000  0.000000  0.732143  0.267857 
+ 0.285714  0.125000  0.160714  0.428571 
+ 0.214286  0.375000  0.178571  0.232143 
+ 0.160714  0.267857  0.160714  0.410714 
+ 0.142857  0.267857  0.125000  0.464286 
+ 0.071429  0.089286  0.053571  0.785714 
+ 0.928571  0.000000  0.071429  0.000000 
+ 0.000000  0.000000  0.000000  1.000000 
+ 0.000000  0.000000  1.000000  0.000000 
+ 0.821429  0.035714  0.142857  0.000000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif NARARGRRGWHYYTATGA MEME-3 regular expression
+--------------------------------------------------------------------------------
+[ACTG][AC][AG]A[GA]G[AG][GA][GT][TA][CTA][TC][TC]TATGA
+--------------------------------------------------------------------------------
+
+
+
+
+Time 564.51 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+MOTIF AARATCDAAAARACARAAAV MEME-4	width =  20  sites =  53  llr = 628  E-value = 2.7e-012
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif AARATCDAAAARACARAAAV MEME-4 Description
+--------------------------------------------------------------------------------
+Simplified        A  874821377793826679a4
+pos.-specific     C  :1:1:5232112282:11:2
+probability       G  1:6:124:2::5::14:::4
+matrix            T  12::622::2:::12:1:::
+
+         bits    2.1                     
+                 1.9                     
+                 1.7                   * 
+                 1.5           *      ** 
+Relative         1.3    *      * *    ** 
+Entropy          1.0 *  *   *  * ** * ** 
+(17.1 bits)      0.8 * **   **** ** * ** 
+                 0.6 ****   ******* **** 
+                 0.4 *****  *************
+                 0.2 ****** *************
+                 0.0 --------------------
+
+Multilevel           AAGATCGAAAAGACAAAAAA
+consensus              A ATAC   AC  G   G
+sequence                   T            C
+                                         
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif AARATCDAAAARACARAAAV MEME-4 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name            Strand  Start   P-value                    Site      
+-------------            ------  ----- ---------            --------------------
+BD_RS04180                   +    298  8.67e-10 AATGGAGTTC AAGATGGAAAAGCCAAAAAG CACGTCTCAT
+BD_RS04175                   -    151  8.67e-10 AATGGAGTTC AAGATGGAAAAGCCAAAAAG CACGTCTCAT
+BD_RS11180                   -    236  2.84e-08 TAAATTCCCA AAGATTTACAAAACAAAAAC AACCCCGACC
+BD_RS08615                   -    322  2.84e-08 TCCTGAAAGC AAACTGCAAAAGACAAAAAA CTGCATCAAT
+BD_RS17375                   -    182  3.80e-08 TCCAAATTGC ATAATTACAAAGACAAAAAG CGCGAGATAA
+BD_RS17245                   +    226  3.80e-08 GCTAAGATAA AAGCAGAAAAAGACAGAAAG TTTTTTTAAC
+BD_RS07090                   -     72  3.80e-08 TCAATGAATT AAGCGCAAAAAAACAAAAAG TGACCCAAAG
+BD_RS03585                   -    249  1.13e-07 ATAAACTCCT ATGAGCGAAAAGAAAAAAAC GAATCAGACT
+BD_RS13815                   -    318  1.87e-07 AGCAGCAGCA AAGATGTAATAACCAGAAAC TTAATCTTGA
+BD_RS13810                   +     24  1.87e-07 AGCAGCAGCA AAGATGTAATAACCAGAAAC TTAATCTTGA
+BD_RS05705                   +     71  2.68e-07 CACCAGACTT ACGATCGCAAAGACCGACAG CCATTTCACG
+BD_RS18175                   -     56  3.79e-07 CAGGCAACCC AAAATTGAAACAACAAACAA AAATAAAACG
+BD_RS18395                   -     50  3.79e-07 CACATGGGTA ACAATAAAAAAGACAGCAAC AGCAACTATC
+BD_RS05850                   +    308  3.79e-07 CACATGGGTA ACAATAAAAAAGACAGCAAC AGCAACTATC
+BD_RS01885                   +    129  3.79e-07 AGCAAAAAAT AGAAAAGAAAAGACAAAAAC TGGACTCGAG
+BD_RS13280                   -    319  5.91e-07 CGCCATACCC ACAAACAAAAACACGGAAAG AATAAGTTTT
+BD_RS13980                   +    157  6.59e-07 AAGCGAGGGT TAAAGCCCAAAAACAAAAAG GCCATTATAA
+BD_RS06710                   +    320  6.59e-07 CGTCGCAGAT ATGAACCAAAAACAAAAAAG AATTCCACTT
+BD_RS15500                   -    326  7.33e-07     AGATGA AAGCAGAAGAAGACCGAAAA CTAAGCAGAA
+BD_RS15175                   +     39  7.33e-07 AGACCTCAAC AAGATAGAAACGACAGAAGA ACCAGCAGAT
+BD_RS00570                   +     44  7.33e-07 TCACGACGAA AAGAATGACCACACAAAAAG CGTAGAGAAA
+BD_RS14050                   +    127  8.14e-07 CGCGACGGGA GAAAGCAAACAGACAAAAAG ACCCAGAATC
+BD_RS14625                   +    148  1.00e-06 GATTAGCAAC AAGATCGCCAACAATGAAAC GCTGTCCGCA
+BD_RS14620                   -    240  1.00e-06 GATTAGCAAC AAGATCGCCAACAATGAAAC GCTGTCCGCA
+BD_RS14435                   +    215  1.00e-06 TCAGGGTCTT GAGAACCAGAAAACTGAAAG AACTGTTTAC
+BD_RS00295                   +    176  1.00e-06 CTCTAAGCTC AAGATCCACTAGATCAAAAG TCCAGTGATT
+BD_RS15885                   -    319  1.23e-06 TGACTGTCCA AAAATCACAAACACAATCAC GCTGGTCAGA
+BD_RS14720                   -     21  1.35e-06 CTGCAGGAAC ACGATTGAAAACAAAGTAAA GATGACAATA
+BD_RS05005                   -    310  1.35e-06 GACATTCCAG GAAAATAAGAAGACCAAAAA AAATGCCATT
+BD_RS12335                   +    282  1.49e-06 TTGAAAGGAC AAGAGTGAAACACCTAAAAA TGAGTTTGAA
+BD_RS13850                   -     50  1.65e-06 GGAGTACTTC AAGATGCAGAAGAATACAAA ATTGCAATCC
+BD_RS07245                   -    310  1.65e-06 CATCAAAAAC AAGAACACGACACCAAAAAC ACTTCTCATC
+BD_RS16155                   -    171  1.81e-06 GCTTCATGCT GAGATCCAAAAGCCGATAAG TACATATGGG
+BD_RS16150                   +    276  1.81e-06 GCTTCATGCT GAGATCCAAAAGCCGATAAG TACATATGGG
+BD_RS09355                   +    327  1.81e-06 AAGAATTCAA AAAATATCAAAGACAAGAAC GCCTT     
+BD_RS06080                   -     39  1.81e-06 TCCTTAACAG AACAAATCAAAAACAGAAAA AGTCACCAAC
+BD_RS09580                   +    253  2.19e-06 GCTCTGTCTG AAAATCCCATAGATAATAAA TCTTCACGTA
+BD_RS03065                   +     29  2.19e-06 CATGCAGAAG TAAATTGCATAGACTGAAAG AATATATGCT
+BD_RS02355                   +    106  2.63e-06 TAATGCCCTA ATGTTTTAAAACACAAAAAC CGATTTACAA
+BD_RS00405                   +    139  2.63e-06 GAAATTCCAA AAGACCTCAAAGACCGCAAA GTACCCATGG
+BD_RS06535                   -    210  3.16e-06 TTTAAAGGAA ATGTTTTAGAAAACAAAAAG ATCGTGCGGA
+BD_RS08740                   -    264  3.77e-06 AGCATATCCA AAAAACGAACAGACTAAAGA ACCAAAAATA
+BD_RS07835                   -    142  4.48e-06 CAGTGTTGCA AAGAACGAAGCAACAATAAG ACACCACAGG
+BD_RS14040                   -    123  4.87e-06 CCCAGTTTTA AAAAGTACGTAAACCGAAAG GTGGAGCTAT
+BD_RS14735                   -    197  6.25e-06 CATACCTTGA ATCATCTAATAGCCCGAAAA CTATAGCGAA
+BD_RS14660                   +    230  6.25e-06 CTGATAATTT ACAATCAAGAAACAAGCAAA GGGCCTCGAG
+BD_RS12845                   +     40  6.25e-06 TGGGCTGACC AAGAAATAGACAACAGACAA ATTGCGACGA
+BD_RS12795                   -    141  6.25e-06 CTAATTTTAT ATGATCAACAACAATACAAA AGTCTGGATA
+BD_RS09410                   -    229  7.96e-06 AATGAATTTT AGACTCGACTAGACTAAAAA TTAGTCACTA
+BD_RS07840                   +     47  9.31e-06 GCTGAAGTGC ATGATGGAAAACAAGGACAA GCTGTCAGCC
+BD_RS15620                   -    196  1.46e-05 TGCAGAATTA AAACGGTACTAAACCGAAAA GACCAGCAGA
+BD_RS13855                   -    328  1.46e-05       TCCC TCGATCGCAAAGATCACAAG ACATGCACCA
+BD_RS03650                   +    189  1.94e-05 AATGAAGGTA TAAATCGAATCGATAATAAA TATGAGAACT
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif AARATCDAAAARACARAAAV MEME-4 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+BD_RS04180                        8.7e-10  297_[+4]_34
+BD_RS04175                        8.7e-10  150_[-4]_181
+BD_RS11180                        2.8e-08  235_[-4]_96
+BD_RS08615                        2.8e-08  321_[-4]_10
+BD_RS17375                        3.8e-08  181_[-4]_150
+BD_RS17245                        3.8e-08  225_[+4]_106
+BD_RS07090                        3.8e-08  71_[-4]_260
+BD_RS03585                        1.1e-07  248_[-4]_83
+BD_RS13815                        1.9e-07  317_[-4]_14
+BD_RS13810                        1.9e-07  23_[+4]_308
+BD_RS05705                        2.7e-07  70_[+4]_261
+BD_RS18175                        3.8e-07  55_[-4]_276
+BD_RS18395                        3.8e-07  49_[-4]_282
+BD_RS05850                        3.8e-07  307_[+4]_24
+BD_RS01885                        3.8e-07  128_[+4]_203
+BD_RS13280                        5.9e-07  318_[-4]_13
+BD_RS13980                        6.6e-07  156_[+4]_175
+BD_RS06710                        6.6e-07  319_[+4]_12
+BD_RS15500                        7.3e-07  325_[-4]_6
+BD_RS15175                        7.3e-07  38_[+4]_293
+BD_RS00570                        7.3e-07  43_[+4]_288
+BD_RS14050                        8.1e-07  126_[+4]_205
+BD_RS14625                          1e-06  147_[+4]_184
+BD_RS14620                          1e-06  239_[-4]_92
+BD_RS14435                          1e-06  214_[+4]_117
+BD_RS00295                          1e-06  175_[+4]_156
+BD_RS15885                        1.2e-06  318_[-4]_13
+BD_RS14720                        1.4e-06  20_[-4]_311
+BD_RS05005                        1.4e-06  309_[-4]_22
+BD_RS12335                        1.5e-06  281_[+4]_50
+BD_RS13850                        1.6e-06  49_[-4]_282
+BD_RS07245                        1.6e-06  309_[-4]_22
+BD_RS16155                        1.8e-06  170_[-4]_161
+BD_RS16150                        1.8e-06  275_[+4]_56
+BD_RS09355                        1.8e-06  326_[+4]_5
+BD_RS06080                        1.8e-06  38_[-4]_123
+BD_RS09580                        2.2e-06  252_[+4]_79
+BD_RS03065                        2.2e-06  28_[+4]_303
+BD_RS02355                        2.6e-06  105_[+4]_226
+BD_RS00405                        2.6e-06  138_[+4]_193
+BD_RS06535                        3.2e-06  209_[-4]_122
+BD_RS08740                        3.8e-06  263_[-4]_68
+BD_RS07835                        4.5e-06  141_[-4]_190
+BD_RS14040                        4.9e-06  122_[-4]_209
+BD_RS14735                        6.3e-06  196_[-4]_135
+BD_RS14660                        6.3e-06  229_[+4]_102
+BD_RS12845                        6.3e-06  39_[+4]_292
+BD_RS12795                        6.3e-06  140_[-4]_191
+BD_RS09410                          8e-06  228_[-4]_103
+BD_RS07840                        9.3e-06  46_[+4]_285
+BD_RS15620                        1.5e-05  195_[-4]_136
+BD_RS13855                        1.5e-05  327_[-4]_4
+BD_RS03650                        1.9e-05  188_[+4]_143
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif AARATCDAAAARACARAAAV MEME-4 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF AARATCDAAAARACARAAAV width=20 seqs=53
+BD_RS04180               (  298) AAGATGGAAAAGCCAAAAAG  1 
+BD_RS04175               (  151) AAGATGGAAAAGCCAAAAAG  1 
+BD_RS11180               (  236) AAGATTTACAAAACAAAAAC  1 
+BD_RS08615               (  322) AAACTGCAAAAGACAAAAAA  1 
+BD_RS17375               (  182) ATAATTACAAAGACAAAAAG  1 
+BD_RS17245               (  226) AAGCAGAAAAAGACAGAAAG  1 
+BD_RS07090               (   72) AAGCGCAAAAAAACAAAAAG  1 
+BD_RS03585               (  249) ATGAGCGAAAAGAAAAAAAC  1 
+BD_RS13815               (  318) AAGATGTAATAACCAGAAAC  1 
+BD_RS13810               (   24) AAGATGTAATAACCAGAAAC  1 
+BD_RS05705               (   71) ACGATCGCAAAGACCGACAG  1 
+BD_RS18175               (   56) AAAATTGAAACAACAAACAA  1 
+BD_RS18395               (   50) ACAATAAAAAAGACAGCAAC  1 
+BD_RS05850               (  308) ACAATAAAAAAGACAGCAAC  1 
+BD_RS01885               (  129) AGAAAAGAAAAGACAAAAAC  1 
+BD_RS13280               (  319) ACAAACAAAAACACGGAAAG  1 
+BD_RS13980               (  157) TAAAGCCCAAAAACAAAAAG  1 
+BD_RS06710               (  320) ATGAACCAAAAACAAAAAAG  1 
+BD_RS15500               (  326) AAGCAGAAGAAGACCGAAAA  1 
+BD_RS15175               (   39) AAGATAGAAACGACAGAAGA  1 
+BD_RS00570               (   44) AAGAATGACCACACAAAAAG  1 
+BD_RS14050               (  127) GAAAGCAAACAGACAAAAAG  1 
+BD_RS14625               (  148) AAGATCGCCAACAATGAAAC  1 
+BD_RS14620               (  240) AAGATCGCCAACAATGAAAC  1 
+BD_RS14435               (  215) GAGAACCAGAAAACTGAAAG  1 
+BD_RS00295               (  176) AAGATCCACTAGATCAAAAG  1 
+BD_RS15885               (  319) AAAATCACAAACACAATCAC  1 
+BD_RS14720               (   21) ACGATTGAAAACAAAGTAAA  1 
+BD_RS05005               (  310) GAAAATAAGAAGACCAAAAA  1 
+BD_RS12335               (  282) AAGAGTGAAACACCTAAAAA  1 
+BD_RS13850               (   50) AAGATGCAGAAGAATACAAA  1 
+BD_RS07245               (  310) AAGAACACGACACCAAAAAC  1 
+BD_RS16155               (  171) GAGATCCAAAAGCCGATAAG  1 
+BD_RS16150               (  276) GAGATCCAAAAGCCGATAAG  1 
+BD_RS09355               (  327) AAAATATCAAAGACAAGAAC  1 
+BD_RS06080               (   39) AACAAATCAAAAACAGAAAA  1 
+BD_RS09580               (  253) AAAATCCCATAGATAATAAA  1 
+BD_RS03065               (   29) TAAATTGCATAGACTGAAAG  1 
+BD_RS02355               (  106) ATGTTTTAAAACACAAAAAC  1 
+BD_RS00405               (  139) AAGACCTCAAAGACCGCAAA  1 
+BD_RS06535               (  210) ATGTTTTAGAAAACAAAAAG  1 
+BD_RS08740               (  264) AAAAACGAACAGACTAAAGA  1 
+BD_RS07835               (  142) AAGAACGAAGCAACAATAAG  1 
+BD_RS14040               (  123) AAAAGTACGTAAACCGAAAG  1 
+BD_RS14735               (  197) ATCATCTAATAGCCCGAAAA  1 
+BD_RS14660               (  230) ACAATCAAGAAACAAGCAAA  1 
+BD_RS12845               (   40) AAGAAATAGACAACAGACAA  1 
+BD_RS12795               (  141) ATGATCAACAACAATACAAA  1 
+BD_RS09410               (  229) AGACTCGACTAGACTAAAAA  1 
+BD_RS07840               (   47) ATGATGGAAAACAAGGACAA  1 
+BD_RS15620               (  196) AAACGGTACTAAACCGAAAA  1 
+BD_RS13855               (  328) TCGATCGCAAAGATCACAAG  1 
+BD_RS03650               (  189) TAAATCGAATCGATAATAAA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif AARATCDAAAARACARAAAV MEME-4 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 20 n= 100638 bayes= 11.4404 E= 2.7e-012 
+   164  -1237   -131   -182 
+   135    -82   -263    -82 
+    50   -263    132  -1237 
+   167   -105  -1237   -282 
+   -12   -363    -82    118 
+  -101    101    -31    -36 
+    -1    -46     62    -36 
+   147     18  -1237  -1237 
+   135    -63    -46  -1237 
+   147   -205   -363    -50 
+   170    -82  -1237  -1237 
+    27    -46    112  -1237 
+   157    -17  -1237  -1237 
+   -65    169  -1237   -182 
+   114    -46   -163    -65 
+   114  -1237     83  -1237 
+   143    -82   -363   -101 
+   177   -131  -1237  -1237 
+   185  -1237   -263  -1237 
+    50      7     69  -1237 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif AARATCDAAAARACARAAAV MEME-4 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 20 nsites= 53 E= 2.7e-012 
+ 0.830189  0.000000  0.094340  0.075472 
+ 0.679245  0.132075  0.037736  0.150943 
+ 0.377358  0.037736  0.584906  0.000000 
+ 0.849057  0.113208  0.000000  0.037736 
+ 0.245283  0.018868  0.132075  0.603774 
+ 0.132075  0.471698  0.188679  0.207547 
+ 0.264151  0.169811  0.358491  0.207547 
+ 0.735849  0.264151  0.000000  0.000000 
+ 0.679245  0.150943  0.169811  0.000000 
+ 0.735849  0.056604  0.018868  0.188679 
+ 0.867925  0.132075  0.000000  0.000000 
+ 0.320755  0.169811  0.509434  0.000000 
+ 0.792453  0.207547  0.000000  0.000000 
+ 0.169811  0.754717  0.000000  0.075472 
+ 0.584906  0.169811  0.075472  0.169811 
+ 0.584906  0.000000  0.415094  0.000000 
+ 0.716981  0.132075  0.018868  0.132075 
+ 0.905660  0.094340  0.000000  0.000000 
+ 0.962264  0.000000  0.037736  0.000000 
+ 0.377358  0.245283  0.377358  0.000000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif AARATCDAAAARACARAAAV MEME-4 regular expression
+--------------------------------------------------------------------------------
+AA[GA]A[TA][CT][GAT][AC]AAA[GA][AC]CA[AG]AAA[AGC]
+--------------------------------------------------------------------------------
+
+
+
+
+Time 746.70 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+BD_RS00130                       1.42e-05  54_[+2(1.24e-07)]_42_[-2(1.07e-06)]_\
+    148_[+3(5.85e-06)]_47
+BD_RS00165                       4.91e-04  189_[-2(7.68e-08)]_141
+BD_RS00240                       1.96e-02  16_[-2(1.39e-05)]_314
+BD_RS00295                       1.40e-04  175_[+4(1.00e-06)]_33_\
+    [-1(3.49e-05)]_108
+BD_RS00350                       2.89e-03  89_[+1(1.47e-06)]_115_\
+    [+2(7.60e-05)]_111
+BD_RS00390                       6.64e-04  232_[+2(1.39e-05)]_39_\
+    [+1(9.19e-07)]_44
+BD_RS00405                       2.72e-03  138_[+4(2.63e-06)]_74_\
+    [+2(1.70e-05)]_98
+BD_RS00490                       3.14e-03  132_[-2(2.59e-06)]_133_\
+    [+3(2.63e-05)]_47
+BD_RS00515                       2.44e-02  10_[+2(1.88e-05)]_145_\
+    [+2(1.58e-06)]_154
+BD_RS00525                       1.80e-01  63_[-2(8.28e-05)]_267
+BD_RS00570                       9.81e-06  43_[+4(7.33e-07)]_86_[+2(6.50e-08)]_\
+    181
+BD_RS00675                       5.55e-01  351
+BD_RS00690                       3.78e-03  98_[+4(5.69e-05)]_174_\
+    [+2(8.17e-06)]_38
+BD_RS00730                       3.03e-07  166_[+1(4.48e-07)]_6_[+2(1.59e-09)]_\
+    143
+BD_RS00750                       5.01e-01  221_[+2(9.81e-05)]_109
+BD_RS00780                       7.58e-02  292_[+1(4.67e-05)]_44
+BD_RS01000                       2.42e-03  87_[+4(3.74e-05)]_29_[-3(1.66e-06)]_\
+    197
+BD_RS01035                       3.41e-01  351
+BD_RS01040                       8.93e-01  351
+BD_RS01060                       5.97e-02  61_[+4(3.74e-05)]_270
+BD_RS01145                       4.34e-01  351
+BD_RS01275                       9.08e-01  351
+BD_RS01370                       4.05e-03  106_[+3(1.99e-07)]_227
+BD_RS01415                       1.46e-02  235_[-2(4.67e-06)]_9_[+2(7.60e-05)]_\
+    65
+BD_RS01425                       1.79e-01  232_[+2(1.54e-05)]_98
+BD_RS01525                       9.10e-02  189_[+2(5.34e-05)]_141
+BD_RS01565                       4.01e-01  351
+BD_RS01720                       1.84e-02  38_[+2(3.07e-05)]_122
+BD_RS01730                       2.32e-02  286_[+3(4.11e-06)]_47
+BD_RS01745                       8.27e-01  351
+BD_RS01880                       2.91e-06  12_[-2(3.90e-08)]_102_\
+    [-2(9.10e-06)]_3_[+1(1.33e-06)]_177
+BD_RS01885                       9.43e-03  128_[+4(3.79e-07)]_203
+BD_RS02130                       3.50e-03  14_[+3(5.43e-05)]_101_\
+    [-2(3.37e-05)]_138_[+1(5.22e-05)]_44
+BD_RS02160                       1.82e-02  41_[-2(1.70e-05)]_119
+BD_RS02230                       4.50e-02  231_[-2(1.79e-06)]_16_\
+    [-2(6.38e-05)]_62
+BD_RS02235                       5.24e-01  351
+BD_RS02285                       1.99e-03  79_[-3(1.90e-06)]_254
+BD_RS02355                       4.41e-04  74_[+1(3.00e-06)]_16_[+4(2.63e-06)]_\
+    42_[+4(9.32e-05)]_164
+BD_RS02370                       1.21e-01  218_[-2(9.02e-05)]_112
+BD_RS02420                       2.85e-02  75_[+3(6.76e-05)]_107_\
+    [+2(2.79e-05)]_65_[+3(7.76e-05)]_47
+BD_RS02425                       7.92e-01  351
+BD_RS02460                       8.44e-01  351
+BD_RS02465                       9.21e-01  351
+BD_RS02580                       1.30e-06  48_[-1(9.77e-09)]_154_\
+    [+2(2.79e-05)]_48_[+3(7.76e-05)]_47
+BD_RS02630                       3.31e-02  93_[-2(5.24e-06)]_67
+BD_RS02650                       2.22e-05  106_[-3(7.33e-06)]_74_\
+    [-2(5.47e-07)]_5_[-1(4.94e-05)]_63_[+1(8.00e-05)]_34
+BD_RS02680                       1.79e-02  12_[-3(5.85e-05)]_52_[+2(9.81e-05)]_\
+    183_[+3(5.85e-05)]_47
+BD_RS02765                       2.68e-04  15_[-2(5.50e-08)]_25_[+2(4.13e-07)]_\
+    1_[+2(4.07e-05)]_77
+BD_RS02775                       1.52e-02  233_[+1(1.27e-05)]_103
+BD_RS02785                       1.21e-01  155_[+2(1.70e-05)]_175
+BD_RS02800                       1.27e-01  238_[-3(8.87e-05)]_95
+BD_RS02815                       9.72e-02  351
+BD_RS02855                       7.16e-06  183_[+1(2.02e-05)]_37_\
+    [-1(6.19e-09)]_101
+BD_RS02880                       2.64e-02  80_[+2(5.84e-05)]_4_[-3(1.51e-05)]_\
+    228
+BD_RS02925                       1.18e-03  34_[-2(1.58e-06)]_296
+BD_RS02995                       7.67e-01  351
+BD_RS03065                       1.45e-02  28_[+4(2.19e-06)]_303
+BD_RS03090                       4.21e-01  235_[+4(4.78e-05)]_96
+BD_RS03110                       9.22e-02  139_[-3(4.32e-05)]_194
+BD_RS03385                       2.56e-02  19_[-3(2.83e-06)]_314
+BD_RS18145                       2.56e-02  286_[+3(2.83e-06)]_47
+BD_RS03395                       6.08e-01  351
+BD_RS03470                       8.56e-01  351
+BD_RS03575                       3.14e-01  351
+BD_RS03585                       6.34e-03  248_[-4(1.13e-07)]_83
+BD_RS03605                       1.84e-05  237_[+2(7.68e-08)]_9_[-1(6.05e-07)]_\
+    69
+BD_RS03610                       1.48e-01  181
+BD_RS03650                       3.23e-04  102_[-4(7.95e-05)]_20_\
+    [-3(1.24e-05)]_28_[+4(1.94e-05)]_31_[-2(9.10e-06)]_91
+BD_RS03665                       9.51e-05  160_[+2(5.47e-07)]_87_\
+    [+1(6.48e-05)]_68
+BD_RS03785                       9.60e-04  169_[-2(8.28e-05)]_6_[+2(1.22e-06)]_\
+    56_[+4(2.55e-05)]_58
+BD_RS03825                       5.92e-01  351
+BD_RS03880                       6.25e-01  351
+BD_RS03995                       9.46e-02  99_[-4(1.36e-05)]_62
+BD_RS04045                       1.10e-02  50_[-2(6.38e-05)]_110
+BD_RS04050                       2.96e-01  351
+BD_RS04055                       5.13e-03  286_[+3(6.55e-06)]_47
+BD_RS04105                       4.13e-02  79_[+3(8.87e-05)]_21_[-3(2.49e-06)]_\
+    215
+BD_RS04175                       9.00e-08  132_[+1(1.62e-06)]_3_[-4(8.67e-10)]_\
+    181
+BD_RS04180                       9.00e-08  297_[+4(8.67e-10)]_3_[-1(1.62e-06)]_\
+    16
+BD_RS04235                       2.05e-02  286_[+3(1.44e-06)]_47
+BD_RS04295                       4.30e-03  27_[+2(7.20e-07)]_133
+BD_RS04500                       2.16e-03  61_[+3(1.83e-05)]_136_\
+    [-2(5.86e-06)]_50_[+3(2.63e-05)]_47
+BD_RS04565                       1.11e-04  174_[+1(2.54e-07)]_7_[-2(1.39e-05)]_\
+    134
+BD_RS04630                       9.61e-03  100_[-2(3.70e-05)]_56_\
+    [+1(7.14e-06)]_159
+BD_RS04635                       8.81e-02  313_[-1(7.14e-06)]_23
+BD_RS04645                       8.14e-01  351
+BD_RS04845                       2.49e-04  156_[+1(1.21e-06)]_50_\
+    [+2(3.71e-06)]_109
+BD_RS04945                       4.73e-02  5_[+2(3.70e-05)]_325
+BD_RS04955                       1.35e-02  161_[-4(9.32e-05)]_105_\
+    [+3(4.11e-06)]_47
+BD_RS04965                       7.81e-01  351
+BD_RS04970                       7.09e-01  351
+BD_RS04975                       1.50e-01  351
+BD_RS05005                       5.65e-03  309_[-4(1.35e-06)]_22
+BD_RS05130                       1.72e-03  161_[-2(2.79e-05)]_104_\
+    [+3(8.17e-06)]_47
+BD_RS05240                       1.25e-01  351
+BD_RS05325                       4.24e-01  181
+BD_RS05450                       1.16e-02  208_[-2(5.86e-06)]_122
+BD_RS05640                       5.38e-03  157_[+2(3.29e-06)]_173
+BD_RS05645                       3.47e-01  351
+BD_RS05650                       3.64e-04  35_[+2(4.07e-05)]_13_[+1(2.83e-07)]_\
+    97
+BD_RS05705                       5.38e-07  70_[+4(2.68e-07)]_13_[-1(9.77e-09)]_\
+    233
+BD_RS05755                       1.65e-03  79_[-2(2.92e-06)]_176_\
+    [-1(6.58e-06)]_60
+BD_RS05830                       6.01e-04  198_[-1(9.77e-09)]_138
+BD_RS05850                       1.30e-04  212_[+2(3.71e-06)]_74_\
+    [+4(3.79e-07)]_24
+BD_RS18395                       1.30e-04  49_[-4(3.79e-07)]_74_[-2(3.71e-06)]_\
+    187
+BD_RS05865                       1.99e-01  148_[+2(3.07e-05)]_182
+BD_RS05900                       6.74e-02  165_[+2(6.97e-05)]_165
+BD_RS06055                       3.46e-02  155_[+1(9.75e-05)]_13_\
+    [-1(7.72e-06)]_153
+BD_RS06080                       2.70e-02  38_[-4(1.81e-06)]_123
+BD_RS06245                       9.05e-02  22_[-4(8.39e-05)]_309
+BD_RS06250                       3.23e-01  351
+BD_RS06260                       1.51e-01  351
+BD_RS06265                       2.59e-01  181
+BD_RS06515                       3.34e-03  162_[+1(2.27e-06)]_109_\
+    [+3(3.99e-05)]_47
+BD_RS06520                       1.55e-02  155_[-4(3.52e-05)]_111_\
+    [+3(4.67e-05)]_47
+BD_RS06535                       2.47e-02  209_[-4(3.16e-06)]_122
+BD_RS06595                       2.05e-01  286_[+3(3.12e-05)]_47
+BD_RS06675                       5.37e-02  286_[+3(5.43e-05)]_47
+BD_RS06710                       2.61e-04  144_[-3(1.12e-05)]_157_\
+    [+4(6.59e-07)]_12
+BD_RS18165                       1.20e-02  244_[-2(2.59e-06)]_86
+BD_RS06810                       5.57e-02  224_[+2(2.59e-06)]_106
+BD_RS06840                       2.51e-01  351
+BD_RS06855                       6.22e-01  351
+BD_RS06975                       2.79e-06  150_[-3(3.12e-05)]_41_\
+    [-1(5.19e-08)]_9_[-1(9.49e-06)]_103
+BD_RS07085                       1.40e-02  234_[+2(6.55e-06)]_96
+BD_RS07090                       1.12e-06  71_[-4(3.80e-08)]_18_[-3(5.04e-05)]_\
+    19_[-2(4.88e-05)]_100_[-2(6.55e-06)]_63
+BD_RS07210                       4.21e-02  16_[+2(1.79e-06)]_314
+BD_RS07220                       8.95e-02  213_[+4(8.39e-05)]_118
+BD_RS07245                       1.04e-06  55_[-4(5.69e-05)]_64_[+1(4.87e-06)]_\
+    [-2(4.67e-06)]_37_[+3(7.76e-05)]_79_[-4(1.65e-06)]_22
+BD_RS07260                       4.27e-01  351
+BD_RS07265                       2.40e-01  297_[+4(2.55e-05)]_34
+BD_RS07270                       1.22e-04  174_[+2(3.87e-09)]_156
+BD_RS07275                       5.50e-05  230_[-2(3.87e-09)]_100
+BD_RS07490                       2.54e-01  10_[-4(3.30e-05)]_321
+BD_RS07835                       4.82e-04  141_[-4(4.48e-06)]_36_\
+    [+2(3.29e-06)]_133
+BD_RS07840                       1.20e-02  46_[+4(9.31e-06)]_22_[+4(7.53e-05)]_\
+    243
+BD_RS08060                       1.32e-02  149_[+2(1.70e-05)]_181
+BD_RS08075                       9.37e-02  327_[-1(7.20e-05)]_9
+BD_RS08320                       2.19e-01  321_[-4(7.13e-05)]_10
+BD_RS08325                       7.78e-02  11_[-3(8.30e-05)]_21_[+4(7.13e-05)]_\
+    281
+BD_RS08330                       4.84e-01  351
+BD_RS08345                       6.70e-02  227_[-2(5.84e-05)]_103
+BD_RS08420                       2.37e-01  351
+BD_RS08440                       5.32e-04  154_[+1(1.33e-06)]_98_\
+    [-3(8.30e-05)]_66
+BD_RS08615                       1.23e-03  254_[-4(5.69e-05)]_47_\
+    [-4(2.84e-08)]_10
+BD_RS08740                       5.69e-02  263_[-4(3.77e-06)]_68
+BD_RS08755                       6.98e-06  262_[-1(1.09e-07)]_74
+BD_RS08855                       2.48e-05  200_[+1(1.99e-07)]_71_\
+    [+3(1.25e-06)]_47
+BD_RS09295                       1.40e-01  39_[+2(6.38e-05)]_291
+BD_RS09315                       3.16e-04  217_[+2(7.20e-07)]_48_\
+    [+3(5.22e-06)]_47
+BD_RS18175                       2.22e-05  55_[-4(3.79e-07)]_55_[+1(1.21e-06)]_\
+    206
+BD_RS09350                       1.82e-02  286_[+3(6.55e-06)]_47
+BD_RS09355                       6.03e-04  145_[-3(9.10e-06)]_163_\
+    [+4(1.81e-06)]_5
+BD_RS09370                       5.91e-02  42_[+2(2.53e-05)]_288
+BD_RS09385                       6.39e-01  351
+BD_RS09390                       1.49e-06  68_[+1(1.90e-08)]_71_[+3(2.83e-06)]_\
+    9
+BD_RS09395                       3.86e-02  223_[+2(1.25e-05)]_107
+BD_RS09410                       1.22e-02  228_[-4(7.96e-06)]_38_\
+    [+3(2.86e-05)]_47
+BD_RS09580                       7.85e-07  187_[-1(1.01e-06)]_14_\
+    [+2(2.59e-06)]_15_[+4(2.19e-06)]_79
+BD_RS09590                       2.82e-02  206_[-2(6.55e-06)]_124
+BD_RS09600                       1.14e-05  74_[+2(5.86e-06)]_2_[+1(2.29e-07)]_\
+    69
+BD_RS09635                       2.02e-03  202_[+2(7.20e-07)]_128
+BD_RS09640                       1.43e-01  193_[-2(5.84e-05)]_137
+BD_RS09815                       2.09e-02  286_[+3(1.83e-05)]_47
+BD_RS09995                       8.80e-03  227_[+2(2.59e-06)]_103
+BD_RS10130                       2.27e-01  351
+BD_RS10265                       4.96e-01  351
+BD_RS10270                       7.85e-02  177_[-3(9.10e-06)]_156
+BD_RS10280                       1.24e-03  188_[+2(8.28e-05)]_77_\
+    [+3(6.77e-07)]_47
+BD_RS10465                       9.45e-01  351
+BD_RS10535                       2.51e-03  184_[+4(1.36e-05)]_10_\
+    [-2(2.08e-05)]_116
+BD_RS10560                       9.01e-03  219_[-3(1.99e-07)]_114
+BD_RS10620                       8.42e-01  351
+BD_RS10625                       1.00e-03  31_[-1(1.74e-07)]_305
+BD_RS10715                       1.87e-04  100_[-1(1.27e-08)]_66
+BD_RS10775                       1.96e-02  211_[+2(4.46e-05)]_54_\
+    [+3(2.41e-05)]_47
+BD_RS18180                       6.60e-01  351
+BD_RS11005                       2.77e-02  178_[+2(4.88e-05)]_116_\
+    [-4(7.95e-05)]_16
+BD_RS11180                       5.72e-09  212_[-2(2.59e-06)]_2_[-4(2.84e-08)]_\
+    14_[-1(3.45e-07)]_67
+BD_RS11265                       4.75e-02  150_[+3(4.32e-05)]_13
+BD_RS11430                       4.33e-02  224_[+2(3.29e-06)]_106
+BD_RS11445                       5.16e-02  91_[+4(7.13e-05)]_240
+BD_RS11535                       4.48e-01  351
+BD_RS11565                       1.43e-01  286_[+3(3.12e-05)]_47
+BD_RS11950                       4.25e-01  351
+BD_RS11955                       6.09e-01  351
+BD_RS11960                       1.70e-01  181
+BD_RS11975                       8.13e-01  351
+BD_RS12000                       5.99e-01  351
+BD_RS12055                       5.04e-02  199_[+1(2.28e-05)]_137
+BD_RS12070                       7.54e-05  48_[+2(7.32e-06)]_15_[+1(8.17e-07)]_\
+    82
+BD_RS12110                       2.87e-01  351
+BD_RS12210                       3.06e-01  351
+BD_RS12215                       6.03e-02  309_[+1(6.83e-05)]_27
+BD_RS12220                       5.93e-01  351
+BD_RS12240                       1.07e-02  41_[-4(1.46e-05)]_81_[-3(1.51e-05)]_\
+    126_[+3(6.76e-05)]_47
+BD_RS12250                       4.19e-02  55_[-4(7.53e-05)]_151_\
+    [-2(4.07e-05)]_104
+BD_RS12285                       1.74e-03  181_[-2(4.07e-05)]_9_[+1(7.72e-06)]_\
+    19_[+2(1.79e-06)]_85
+BD_RS12330                       5.21e-01  181
+BD_RS12335                       5.59e-06  10_[+2(6.97e-05)]_110_\
+    [+1(1.55e-07)]_125_[+4(1.49e-06)]_50
+BD_RS12340                       5.60e-01  351
+BD_RS12400                       8.22e-01  351
+BD_RS12405                       3.04e-01  184_[-4(3.98e-05)]_147
+BD_RS12450                       5.85e-01  351
+BD_RS12510                       7.06e-01  181
+BD_RS12525                       4.51e-02  22_[+2(6.97e-05)]_54_[-2(7.60e-05)]_\
+    63
+BD_RS12710                       2.15e-02  70_[+2(4.46e-05)]_90
+BD_RS12750                       3.43e-03  174_[+2(9.02e-05)]_91_\
+    [+3(1.66e-06)]_47
+BD_RS12795                       3.45e-02  47_[+4(7.95e-05)]_73_[-4(6.25e-06)]_\
+    191
+BD_RS12845                       7.05e-04  39_[+4(6.25e-06)]_19_[-3(1.01e-05)]_\
+    255
+BD_RS12880                       5.22e-01  351
+BD_RS12885                       3.24e-03  207_[-1(5.96e-08)]_129
+BD_RS12890                       8.29e-04  232_[+1(5.96e-08)]_104
+BD_RS13005                       1.09e-02  239_[+2(7.20e-07)]_91
+BD_RS13130                       7.53e-01  351
+BD_RS13180                       2.41e-02  77_[+2(2.59e-06)]_253
+BD_RS13225                       6.23e-03  167_[+2(1.22e-06)]_58_\
+    [-4(9.81e-05)]_85
+BD_RS13280                       4.55e-03  318_[-4(5.91e-07)]_13
+BD_RS13290                       1.40e-04  92_[-3(8.17e-06)]_128_\
+    [+1(3.10e-07)]_98
+BD_RS13335                       2.37e-01  87_[+3(8.87e-05)]_246
+BD_RS13350                       1.10e-01  51_[-2(6.97e-05)]_22_[-4(8.84e-05)]_\
+    237
+BD_RS13425                       5.26e-01  351
+BD_RS13805                       2.64e-01  351
+BD_RS13810                       4.31e-07  23_[+4(1.87e-07)]_69_[-2(1.98e-07)]_\
+    165_[-3(2.63e-05)]_35
+BD_RS13815                       4.31e-07  44_[+3(2.63e-05)]_165_\
+    [+2(1.98e-07)]_69_[-4(1.87e-07)]_14
+BD_RS13835                       2.36e-01  194_[-2(9.81e-05)]_136
+BD_RS13845                       7.08e-01  351
+BD_RS13850                       3.61e-04  49_[-4(1.65e-06)]_28_[+4(1.46e-05)]_\
+    103_[+2(1.54e-05)]_110
+BD_RS13855                       2.02e-03  203_[-2(1.54e-05)]_103_\
+    [-4(1.46e-05)]_4
+BD_RS13860                       9.21e-02  193_[+3(8.30e-05)]_140
+BD_RS13870                       6.71e-01  351
+BD_RS13885                       2.30e-01  351
+BD_RS13980                       1.30e-02  156_[+4(6.59e-07)]_175
+BD_RS13985                       3.55e-01  181
+BD_RS14040                       9.65e-06  2_[+2(1.70e-05)]_99_[-4(4.87e-06)]_\
+    29_[-1(7.28e-07)]_165
+BD_RS14050                       9.39e-06  126_[+4(8.14e-07)]_90_\
+    [+1(2.54e-07)]_100
+BD_RS14070                       1.05e-04  121_[-3(9.47e-05)]_58_\
+    [-2(1.46e-07)]_10_[+2(9.02e-05)]_37_[+3(3.99e-05)]_47
+BD_RS14075                       1.79e-04  121_[-3(3.99e-05)]_37_\
+    [-2(9.02e-05)]_10_[+2(1.46e-07)]_58_[+3(9.47e-05)]_47
+BD_RS14165                       5.19e-03  66_[+2(1.13e-05)]_100_\
+    [+1(2.28e-05)]_149
+BD_RS14180                       1.08e-01  189_[+2(4.88e-05)]_141
+BD_RS14195                       4.68e-01  351
+BD_RS14220                       4.83e-01  351
+BD_RS14395                       1.15e-04  45_[+2(2.29e-06)]_46_[-1(1.47e-06)]_\
+    54
+BD_RS14405                       5.61e-02  90_[+1(9.75e-05)]_92_[-2(6.97e-05)]_\
+    133
+BD_RS14410                       1.74e-01  286_[+2(6.97e-05)]_44
+BD_RS14420                       4.44e-01  181
+BD_RS14435                       2.99e-02  214_[+4(1.00e-06)]_117
+BD_RS14500                       5.64e-01  351
+BD_RS14510                       6.32e-02  41_[-3(6.55e-06)]_227_\
+    [+3(1.66e-05)]_47
+BD_RS14555                       6.65e-01  351
+BD_RS14565                       1.09e-02  218_[-2(6.97e-05)]_36_\
+    [+1(7.14e-06)]_61
+BD_RS14620                       6.52e-08  102_[-3(1.08e-06)]_89_\
+    [+2(3.58e-07)]_9_[-4(1.00e-06)]_92
+BD_RS14625                       6.52e-08  147_[+4(1.00e-06)]_9_[-2(3.58e-07)]_\
+    89_[+3(1.08e-06)]_47
+BD_RS14660                       5.04e-02  229_[+4(6.25e-06)]_102
+BD_RS14720                       5.08e-02  20_[-4(1.35e-06)]_230_\
+    [+4(7.96e-06)]_61
+BD_RS14735                       1.01e-03  65_[-2(8.28e-05)]_13_[-2(9.41e-07)]_\
+    76_[-4(6.25e-06)]_135
+BD_RS14775                       6.44e-02  159_[+4(7.95e-05)]_172
+BD_RS14800                       1.51e-06  211_[-1(1.90e-08)]_74_\
+    [+4(1.26e-05)]_31
+BD_RS14810                       3.28e-03  216_[+2(4.67e-06)]_49_\
+    [+3(8.17e-06)]_47
+BD_RS14815                       6.49e-01  351
+BD_RS14840                       2.85e-02  99_[+1(2.28e-05)]_67
+BD_RS14845                       7.42e-01  351
+BD_RS14855                       5.81e-02  184_[+2(3.37e-05)]_113_\
+    [-4(7.95e-05)]_13
+BD_RS14860                       2.53e-02  97_[+4(7.95e-05)]_113_\
+    [-2(3.37e-05)]_100
+BD_RS14865                       1.71e-02  206_[+4(3.30e-05)]_7_[+2(1.88e-05)]_\
+    97
+BD_RS14890                       1.73e-01  172_[+1(3.94e-05)]_89_\
+    [+1(1.02e-05)]_60
+BD_RS14900                       1.41e-02  131_[+2(2.29e-06)]_62_\
+    [-2(4.07e-05)]_116
+BD_RS14915                       4.15e-01  170_[-2(9.02e-05)]_160
+BD_RS14925                       5.56e-03  129_[-1(2.77e-05)]_80_\
+    [-2(9.81e-05)]_71_[+3(4.32e-05)]_17
+BD_RS15065                       1.53e-02  95_[-1(4.18e-05)]_38_[+3(7.25e-05)]_\
+    15
+BD_RS15125                       6.18e-02  173_[-2(1.54e-05)]_157
+BD_RS15130                       6.18e-02  186_[+2(1.54e-05)]_144
+BD_RS15145                       1.98e-05  184_[+2(2.67e-07)]_9_[-1(2.08e-06)]_\
+    122
+BD_RS15175                       1.52e-05  38_[+4(7.33e-07)]_64_[-4(5.30e-07)]_\
+    144_[+3(2.90e-07)]_12_[-4(9.81e-05)]_15
+BD_RS15240                       7.92e-06  72_[-3(2.71e-08)]_155_\
+    [+2(5.86e-06)]_85
+BD_RS15345                       9.58e-02  116_[-2(3.70e-05)]_214
+BD_RS15435                       1.69e-04  43_[+2(5.24e-06)]_67_[+1(4.87e-06)]_\
+    140_[+3(3.68e-05)]_47
+BD_RS15500                       2.06e-06  65_[-1(3.71e-05)]_97_[+2(4.07e-05)]_\
+    36_[+1(3.10e-07)]_76_[-4(7.33e-07)]_6
+BD_RS15525                       5.31e-01  351
+BD_RS15575                       8.34e-01  181
+BD_RS15595                       7.78e-01  351
+BD_RS15600                       5.77e-02  229_[+2(1.01e-05)]_101
+BD_RS15620                       1.55e-02  195_[-4(1.46e-05)]_14_\
+    [+2(8.28e-05)]_101
+BD_RS15705                       4.38e-01  351
+BD_RS15865                       1.71e-03  158_[-2(1.07e-06)]_39_\
+    [-2(1.13e-05)]_112
+BD_RS15885                       1.00e-04  206_[-2(4.67e-06)]_91_\
+    [-4(1.23e-06)]_13
+BD_RS16030                       5.89e-01  351
+BD_RS16055                       6.71e-01  351
+BD_RS16070                       2.26e-01  351
+BD_RS16150                       4.51e-04  139_[+2(6.55e-06)]_115_\
+    [+4(1.81e-06)]_56
+BD_RS16155                       4.51e-04  170_[-4(1.81e-06)]_115_\
+    [-2(6.55e-06)]_25
+BD_RS16160                       2.59e-05  193_[+1(1.78e-06)]_78_\
+    [+3(1.90e-06)]_47
+BD_RS16165                       9.51e-06  172_[-3(1.90e-06)]_78_\
+    [-1(1.78e-06)]_68
+BD_RS16350                       3.72e-01  351
+BD_RS16445                       6.59e-01  351
+BD_RS16450                       6.92e-01  351
+BD_RS16485                       1.36e-03  94_[-2(4.67e-06)]_236
+BD_RS16495                       4.42e-03  214_[-4(5.07e-05)]_52_\
+    [+3(1.66e-06)]_47
+BD_RS16560                       1.72e-01  286_[+3(4.32e-05)]_47
+BD_RS16860                       9.38e-01  351
+BD_RS16875                       2.87e-02  286_[+3(7.93e-07)]_47
+BD_RS16885                       3.19e-01  286_[+3(9.47e-05)]_47
+BD_RS17000                       3.41e-02  186_[+4(3.52e-05)]_145
+BD_RS17005                       1.69e-01  223_[+1(5.83e-05)]_113
+BD_RS17170                       1.30e-03  32_[-3(4.11e-06)]_131
+BD_RS17185                       9.49e-01  351
+BD_RS17245                       1.91e-03  225_[+4(3.80e-08)]_106
+BD_RS17270                       8.32e-01  351
+BD_RS17280                       3.95e-01  14_[-4(5.37e-05)]_317
+BD_RS17315                       1.98e-01  351
+BD_RS17375                       2.89e-05  103_[-2(5.24e-06)]_57_\
+    [-4(3.80e-08)]_150
+BD_RS17565                       3.48e-04  64_[+1(1.33e-06)]_102
+BD_RS17570                       4.63e-01  351
+BD_RS17630                       2.99e-02  209_[+1(8.29e-06)]_101_\
+    [-1(7.59e-05)]_11
+BD_RS17655                       3.94e-03  201_[+1(1.01e-06)]_70_\
+    [+3(9.47e-05)]_47
+BD_RS17700                       9.69e-01  351
+BD_RS17735                       3.60e-03  194_[+1(1.10e-05)]_142
+BD_RS17740                       3.67e-02  81_[-1(6.15e-05)]_85
+BD_RS17765                       2.73e-04  2_[-3(6.55e-06)]_83_[-2(3.70e-05)]_\
+    34_[-2(1.70e-07)]_16_[+2(4.88e-05)]_135
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because requested number of motifs (4) found.
+********************************************************************************
+
+CPU: WKS059437
+
+********************************************************************************
